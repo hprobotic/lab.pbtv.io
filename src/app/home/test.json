@@ -1,0 +1,3942 @@
+{
+  "id": "vebotv",
+  "name": "VeboTV",
+  "description": "Trực tiếp Bóng Đá hàng đầu Việt Nam",
+  "color": "#01912f",
+  "url": "https://vbtv.pro/",
+  "disable_ads": true,
+  "grid_number": 3,
+  "image": { "type": "cover", "url": "https://vbtv.pro/vebo-icon.png" },
+  "groups": [
+    {
+      "id": "upcoming",
+      "name": "🔥 TÂM ĐIỂM BÓNG ĐÁ",
+      "image": null,
+      "channels": [
+        {
+          "id": "xeVp3EL",
+          "name": "⚽ Karlsruher SC vs Schalke 04 | 19:00 01/11",
+          "type": "single",
+          "display": "thumbnail-only",
+          "image": {
+            "padding": 1,
+            "background_color": "#ececec",
+            "display": "contain",
+            "url": "https://img-90p.4shares.live/mvb/20251101/bg_xeVp3EL_1761415255032.webp",
+            "width": 760,
+            "height": 616
+          },
+          "enable_detail": false,
+          "sources": [],
+          "labels": [
+            {
+              "text": "👨‍💼 Người Sói",
+              "position": "bottom-left",
+              "color": "#01912f",
+              "text_color": "#ffffff"
+            },
+            {
+              "text": "● Live",
+              "position": "bottom-right",
+              "color": "#E73131",
+              "text_color": "#ffffff"
+            },
+            {
+              "text": "",
+              "position": "center-center",
+              "color": "#00ffffff",
+              "text_color": "#ffffff"
+            },
+            {
+              "text": "0 - 1",
+              "position": "center-center",
+              "color": "#ffd042",
+              "text_color": "#000000"
+            },
+            {
+              "text": "69'",
+              "position": "center-center",
+              "color": "#00d345",
+              "text_color": "#ffffff"
+            }
+          ],
+          "share": { "url": "https://vbtv.pro/match/xeVp3EL" },
+          "remote_data": { "url": "https://vbtv.pro/match/xeVp3EL" },
+          "org_metadata": {
+            "image": "https://img-90p.4shares.live/mvb/20251101/bg_xeVp3EL_1761415255032.webp",
+            "title": "Karlsruher SC vs Schalke 04 | 19:00 01/11",
+            "description": "Karlsruher SC vs Schalke 04 | 19:00 01/11"
+          }
+        },
+        {
+          "id": "rl8tjQn",
+          "name": "⚽ Công An TP. Hồ Chí Minh vs Hải Phòng | 19:15 01/11",
+          "type": "single",
+          "display": "thumbnail-only",
+          "image": {
+            "padding": 1,
+            "background_color": "#ececec",
+            "display": "contain",
+            "url": "https://img-90p.4shares.live/mvb/20251101/bg_rl8tjQn_1761963661361.webp",
+            "width": 760,
+            "height": 616
+          },
+          "enable_detail": false,
+          "sources": [],
+          "labels": [
+            {
+              "text": "👨‍💼 Người Thỏ",
+              "position": "bottom-left",
+              "color": "#01912f",
+              "text_color": "#ffffff"
+            },
+            {
+              "text": "● Live",
+              "position": "bottom-right",
+              "color": "#E73131",
+              "text_color": "#ffffff"
+            },
+            {
+              "text": "",
+              "position": "center-center",
+              "color": "#00ffffff",
+              "text_color": "#ffffff"
+            },
+            {
+              "text": "1 - 0",
+              "position": "center-center",
+              "color": "#ffd042",
+              "text_color": "#000000"
+            },
+            {
+              "text": "55'",
+              "position": "center-center",
+              "color": "#00d345",
+              "text_color": "#ffffff"
+            }
+          ],
+          "share": { "url": "https://vbtv.pro/match/rl8tjQn" },
+          "remote_data": { "url": "https://vbtv.pro/match/rl8tjQn" },
+          "org_metadata": {
+            "image": "https://img-90p.4shares.live/mvb/20251101/bg_rl8tjQn_1761963661361.webp",
+            "title": "Công An TP. Hồ Chí Minh vs Hải Phòng | 19:15 01/11",
+            "description": "Công An TP. Hồ Chí Minh vs Hải Phòng | 19:15 01/11"
+          }
+        },
+        {
+          "id": "5yTBMzV",
+          "name": "⚽ Leicester City vs Blackburn Rovers | 19:30 01/11",
+          "type": "single",
+          "display": "thumbnail-only",
+          "image": {
+            "padding": 1,
+            "background_color": "#ececec",
+            "display": "contain",
+            "url": "https://img-90p.4shares.live/mvb/20251101/bg_5yTBMzV_1761415255032.webp",
+            "width": 760,
+            "height": 616
+          },
+          "enable_detail": false,
+          "sources": [],
+          "labels": [
+            {
+              "text": "👨‍💼 Người Cồn",
+              "position": "bottom-left",
+              "color": "#01912f",
+              "text_color": "#ffffff"
+            },
+            {
+              "text": "● Live",
+              "position": "bottom-right",
+              "color": "#E73131",
+              "text_color": "#ffffff"
+            },
+            {
+              "text": "",
+              "position": "center-center",
+              "color": "#00ffffff",
+              "text_color": "#ffffff"
+            },
+            {
+              "text": "0 - 1",
+              "position": "center-center",
+              "color": "#ffd042",
+              "text_color": "#000000"
+            },
+            {
+              "text": "HT",
+              "position": "center-center",
+              "color": "#00d345",
+              "text_color": "#ffffff"
+            }
+          ],
+          "share": { "url": "https://vbtv.pro/match/5yTBMzV" },
+          "remote_data": { "url": "https://vbtv.pro/match/5yTBMzV" },
+          "org_metadata": {
+            "image": "https://img-90p.4shares.live/mvb/20251101/bg_5yTBMzV_1761415255032.webp",
+            "title": "Leicester City vs Blackburn Rovers | 19:30 01/11",
+            "description": "Leicester City vs Blackburn Rovers | 19:30 01/11"
+          }
+        },
+        {
+          "id": "b9RXm74",
+          "name": "⚽ Villarreal vs Rayo Vallecano | 20:00 01/11",
+          "type": "single",
+          "display": "thumbnail-only",
+          "image": {
+            "padding": 1,
+            "background_color": "#ececec",
+            "display": "contain",
+            "url": "https://img-90p.4shares.live/mvb/20251101/bg_b9RXm74_1761415255032.webp",
+            "width": 760,
+            "height": 616
+          },
+          "enable_detail": false,
+          "sources": [],
+          "labels": [
+            {
+              "text": "👨‍💼 Người Già",
+              "position": "bottom-left",
+              "color": "#01912f",
+              "text_color": "#ffffff"
+            },
+            {
+              "text": "● Live",
+              "position": "bottom-right",
+              "color": "#E73131",
+              "text_color": "#ffffff"
+            },
+            {
+              "text": "",
+              "position": "center-center",
+              "color": "#00ffffff",
+              "text_color": "#ffffff"
+            },
+            {
+              "text": "1 - 0",
+              "position": "center-center",
+              "color": "#ffd042",
+              "text_color": "#000000"
+            },
+            {
+              "text": "29'",
+              "position": "center-center",
+              "color": "#00d345",
+              "text_color": "#ffffff"
+            }
+          ],
+          "share": { "url": "https://vbtv.pro/match/b9RXm74" },
+          "remote_data": { "url": "https://vbtv.pro/match/b9RXm74" },
+          "org_metadata": {
+            "image": "https://img-90p.4shares.live/mvb/20251101/bg_b9RXm74_1761415255032.webp",
+            "title": "Villarreal vs Rayo Vallecano | 20:00 01/11",
+            "description": "Villarreal vs Rayo Vallecano | 20:00 01/11"
+          }
+        },
+        {
+          "id": "CXIGrL1",
+          "name": "⚽ Udinese vs Atalanta | 21:00 01/11",
+          "type": "single",
+          "display": "thumbnail-only",
+          "image": {
+            "padding": 1,
+            "background_color": "#ececec",
+            "display": "contain",
+            "url": "https://img-90p.4shares.live/mvb/20251101/bg_CXIGrL1_1761962401677.webp",
+            "width": 760,
+            "height": 616
+          },
+          "enable_detail": false,
+          "sources": [],
+          "labels": [
+            {
+              "text": "👨‍💼 A Núi",
+              "position": "bottom-left",
+              "color": "#01912f",
+              "text_color": "#ffffff"
+            },
+            {
+              "text": "● Live",
+              "position": "bottom-right",
+              "color": "#E73131",
+              "text_color": "#ffffff"
+            }
+          ],
+          "share": { "url": "https://vbtv.pro/match/CXIGrL1" },
+          "remote_data": { "url": "https://vbtv.pro/match/CXIGrL1" },
+          "org_metadata": {
+            "image": "https://img-90p.4shares.live/mvb/20251101/bg_CXIGrL1_1761962401677.webp",
+            "title": "Udinese vs Atalanta | 21:00 01/11",
+            "description": "Udinese vs Atalanta | 21:00 01/11"
+          }
+        },
+        {
+          "id": "I7a6jUp",
+          "name": "⚽ RB Leipzig vs Stuttgart | 21:30 01/11",
+          "type": "single",
+          "display": "thumbnail-only",
+          "image": {
+            "padding": 1,
+            "background_color": "#ececec",
+            "display": "contain",
+            "url": "https://img-90p.4shares.live/mvb/20251101/bg_I7a6jUp_1761446701861.webp",
+            "width": 760,
+            "height": 616
+          },
+          "enable_detail": false,
+          "sources": [],
+          "labels": [
+            {
+              "text": "👨‍💼 Moon Knight",
+              "position": "bottom-left",
+              "color": "#01912f",
+              "text_color": "#ffffff"
+            },
+            {
+              "text": "● Live",
+              "position": "bottom-right",
+              "color": "#E73131",
+              "text_color": "#ffffff"
+            }
+          ],
+          "share": { "url": "https://vbtv.pro/match/I7a6jUp" },
+          "remote_data": { "url": "https://vbtv.pro/match/I7a6jUp" },
+          "org_metadata": {
+            "image": "https://img-90p.4shares.live/mvb/20251101/bg_I7a6jUp_1761446701861.webp",
+            "title": "RB Leipzig vs Stuttgart | 21:30 01/11",
+            "description": "RB Leipzig vs Stuttgart | 21:30 01/11"
+          }
+        },
+        {
+          "id": "Gcw14UJ",
+          "name": "⚽ Heidenheim vs Eintracht Frankfurt | 21:30 01/11",
+          "type": "single",
+          "display": "thumbnail-only",
+          "image": {
+            "padding": 1,
+            "background_color": "#ececec",
+            "display": "contain",
+            "url": "https://img-90p.4shares.live/mvb/20251101/bg_Gcw14UJ_1761415255032.webp",
+            "width": 760,
+            "height": 616
+          },
+          "enable_detail": false,
+          "sources": [],
+          "labels": [
+            {
+              "text": "👨‍💼 Tai Lung",
+              "position": "bottom-left",
+              "color": "#01912f",
+              "text_color": "#ffffff"
+            }
+          ],
+          "share": { "url": "https://vbtv.pro/match/Gcw14UJ" },
+          "remote_data": { "url": "https://vbtv.pro/match/Gcw14UJ" },
+          "org_metadata": {
+            "image": "https://img-90p.4shares.live/mvb/20251101/bg_Gcw14UJ_1761415255032.webp",
+            "title": "Heidenheim vs Eintracht Frankfurt | 21:30 01/11",
+            "description": "Heidenheim vs Eintracht Frankfurt | 21:30 01/11"
+          }
+        },
+        {
+          "id": "z99fGuu",
+          "name": "⚽ Mainz 05 vs Werder Bremen | 21:30 01/11",
+          "type": "single",
+          "display": "thumbnail-only",
+          "image": {
+            "padding": 1,
+            "background_color": "#ececec",
+            "display": "contain",
+            "url": "https://img-90p.4shares.live/mvb/20251101/bg_z99fGuu_1761415255032.webp",
+            "width": 760,
+            "height": 616
+          },
+          "enable_detail": false,
+          "sources": [],
+          "labels": [
+            {
+              "text": "👨‍💼 Nhà đài",
+              "position": "bottom-left",
+              "color": "#01912f",
+              "text_color": "#ffffff"
+            },
+            {
+              "text": "● Live",
+              "position": "bottom-right",
+              "color": "#E73131",
+              "text_color": "#ffffff"
+            }
+          ],
+          "share": { "url": "https://vbtv.pro/match/z99fGuu" },
+          "remote_data": { "url": "https://vbtv.pro/match/z99fGuu" },
+          "org_metadata": {
+            "image": "https://img-90p.4shares.live/mvb/20251101/bg_z99fGuu_1761415255032.webp",
+            "title": "Mainz 05 vs Werder Bremen | 21:30 01/11",
+            "description": "Mainz 05 vs Werder Bremen | 21:30 01/11"
+          }
+        },
+        {
+          "id": "U9ISEoU",
+          "name": "⚽ St. Pauli vs Borussia M'gladbach | 21:30 01/11",
+          "type": "single",
+          "display": "thumbnail-only",
+          "image": {
+            "padding": 1,
+            "background_color": "#ececec",
+            "display": "contain",
+            "url": "https://img-90p.4shares.live/mvb/20251101/bg_U9ISEoU_1761415255032.webp",
+            "width": 760,
+            "height": 616
+          },
+          "enable_detail": false,
+          "sources": [],
+          "labels": [
+            {
+              "text": "👨‍💼 Nhà đài",
+              "position": "bottom-left",
+              "color": "#01912f",
+              "text_color": "#ffffff"
+            },
+            {
+              "text": "● Live",
+              "position": "bottom-right",
+              "color": "#E73131",
+              "text_color": "#ffffff"
+            }
+          ],
+          "share": { "url": "https://vbtv.pro/match/U9ISEoU" },
+          "remote_data": { "url": "https://vbtv.pro/match/U9ISEoU" },
+          "org_metadata": {
+            "image": "https://img-90p.4shares.live/mvb/20251101/bg_U9ISEoU_1761415255032.webp",
+            "title": "St. Pauli vs Borussia M'gladbach | 21:30 01/11",
+            "description": "St. Pauli vs Borussia M'gladbach | 21:30 01/11"
+          }
+        },
+        {
+          "id": "710zoGk",
+          "name": "⚽ Union Berlin vs SC Freiburg | 21:30 01/11",
+          "type": "single",
+          "display": "thumbnail-only",
+          "image": {
+            "padding": 1,
+            "background_color": "#ececec",
+            "display": "contain",
+            "url": "https://img-90p.4shares.live/mvb/20251101/bg_710zoGk_1761415255032.webp",
+            "width": 760,
+            "height": 616
+          },
+          "enable_detail": false,
+          "sources": [],
+          "labels": [
+            {
+              "text": "👨‍💼 Nhà đài",
+              "position": "bottom-left",
+              "color": "#01912f",
+              "text_color": "#ffffff"
+            },
+            {
+              "text": "● Live",
+              "position": "bottom-right",
+              "color": "#E73131",
+              "text_color": "#ffffff"
+            }
+          ],
+          "share": { "url": "https://vbtv.pro/match/710zoGk" },
+          "remote_data": { "url": "https://vbtv.pro/match/710zoGk" },
+          "org_metadata": {
+            "image": "https://img-90p.4shares.live/mvb/20251101/bg_710zoGk_1761415255032.webp",
+            "title": "Union Berlin vs SC Freiburg | 21:30 01/11",
+            "description": "Union Berlin vs SC Freiburg | 21:30 01/11"
+          }
+        },
+        {
+          "id": "6vDQzOo",
+          "name": "⚽ Burnley vs Arsenal | 22:00 01/11",
+          "type": "single",
+          "display": "thumbnail-only",
+          "image": {
+            "padding": 1,
+            "background_color": "#ececec",
+            "display": "contain",
+            "url": "https://img-90p.4shares.live/mvb/20251101/bg_6vDQzOo_1761963841158.webp",
+            "width": 760,
+            "height": 616
+          },
+          "enable_detail": true,
+          "sources": [],
+          "labels": [
+            {
+              "text": "👨‍💼 2 đầu cầu",
+              "position": "bottom-left",
+              "color": "#dd5916",
+              "text_color": "#ffffff"
+            },
+            {
+              "text": "● Live",
+              "position": "bottom-right",
+              "color": "#E73131",
+              "text_color": "#ffffff"
+            }
+          ],
+          "share": { "url": "https://vbtv.pro/match/6vDQzOo" },
+          "remote_data": { "url": "https://vbtv.pro/match/6vDQzOo" },
+          "org_metadata": {
+            "image": "https://img-90p.4shares.live/mvb/20251101/bg_6vDQzOo_1761963841158.webp",
+            "title": "Burnley vs Arsenal | 22:00 01/11",
+            "description": "Burnley vs Arsenal | 22:00 01/11"
+          }
+        },
+        {
+          "id": "BUDBw0z",
+          "name": "⚽ Brighton & Hove Albion vs Leeds United | 22:00 01/11",
+          "type": "single",
+          "display": "thumbnail-only",
+          "image": {
+            "padding": 1,
+            "background_color": "#ececec",
+            "display": "contain",
+            "url": "https://img-90p.4shares.live/mvb/20251101/bg_BUDBw0z_1761963841158.webp",
+            "width": 760,
+            "height": 616
+          },
+          "enable_detail": false,
+          "sources": [],
+          "labels": [
+            {
+              "text": "👨‍💼 Người Cast",
+              "position": "bottom-left",
+              "color": "#01912f",
+              "text_color": "#ffffff"
+            },
+            {
+              "text": "● Live",
+              "position": "bottom-right",
+              "color": "#E73131",
+              "text_color": "#ffffff"
+            }
+          ],
+          "share": { "url": "https://vbtv.pro/match/BUDBw0z" },
+          "remote_data": { "url": "https://vbtv.pro/match/BUDBw0z" },
+          "org_metadata": {
+            "image": "https://img-90p.4shares.live/mvb/20251101/bg_BUDBw0z_1761963841158.webp",
+            "title": "Brighton & Hove Albion vs Leeds United | 22:00 01/11",
+            "description": "Brighton & Hove Albion vs Leeds United | 22:00 01/11"
+          }
+        },
+        {
+          "id": "RdVL0Oa",
+          "name": "⚽ Nottingham Forest vs Manchester United | 22:00 01/11",
+          "type": "single",
+          "display": "thumbnail-only",
+          "image": {
+            "padding": 1,
+            "background_color": "#ececec",
+            "display": "contain",
+            "url": "https://img-90p.4shares.live/mvb/20251101/bg_RdVL0Oa_1761963841158.webp",
+            "width": 760,
+            "height": 616
+          },
+          "enable_detail": true,
+          "sources": [],
+          "labels": [
+            {
+              "text": "👨‍💼 3 đầu cầu",
+              "position": "bottom-left",
+              "color": "#dd5916",
+              "text_color": "#ffffff"
+            },
+            {
+              "text": "● Live",
+              "position": "bottom-right",
+              "color": "#E73131",
+              "text_color": "#ffffff"
+            }
+          ],
+          "share": { "url": "https://vbtv.pro/match/RdVL0Oa" },
+          "remote_data": { "url": "https://vbtv.pro/match/RdVL0Oa" },
+          "org_metadata": {
+            "image": "https://img-90p.4shares.live/mvb/20251101/bg_RdVL0Oa_1761963841158.webp",
+            "title": "Nottingham Forest vs Manchester United | 22:00 01/11",
+            "description": "Nottingham Forest vs Manchester United | 22:00 01/11"
+          }
+        },
+        {
+          "id": "VvfGrOW",
+          "name": "⚽ Crystal Palace vs Brentford | 22:00 01/11",
+          "type": "single",
+          "display": "thumbnail-only",
+          "image": {
+            "padding": 1,
+            "background_color": "#ececec",
+            "display": "contain",
+            "url": "https://img-90p.4shares.live/mvb/20251101/bg_VvfGrOW_1761963841158.webp",
+            "width": 760,
+            "height": 616
+          },
+          "enable_detail": false,
+          "sources": [],
+          "labels": [
+            {
+              "text": "👨‍💼 Mỳ Tôm",
+              "position": "bottom-left",
+              "color": "#01912f",
+              "text_color": "#ffffff"
+            },
+            {
+              "text": "● Live",
+              "position": "bottom-right",
+              "color": "#E73131",
+              "text_color": "#ffffff"
+            }
+          ],
+          "share": { "url": "https://vbtv.pro/match/VvfGrOW" },
+          "remote_data": { "url": "https://vbtv.pro/match/VvfGrOW" },
+          "org_metadata": {
+            "image": "https://img-90p.4shares.live/mvb/20251101/bg_VvfGrOW_1761963841158.webp",
+            "title": "Crystal Palace vs Brentford | 22:00 01/11",
+            "description": "Crystal Palace vs Brentford | 22:00 01/11"
+          }
+        },
+        {
+          "id": "vf0mv5G",
+          "name": "⚽ Fulham vs Wolves | 22:00 01/11",
+          "type": "single",
+          "display": "thumbnail-only",
+          "image": {
+            "padding": 1,
+            "background_color": "#ececec",
+            "display": "contain",
+            "url": "https://img-90p.4shares.live/mvb/20251101/bg_vf0mv5G_1761963841158.webp",
+            "width": 760,
+            "height": 616
+          },
+          "enable_detail": false,
+          "sources": [],
+          "labels": [
+            {
+              "text": "👨‍💼 Người Sói",
+              "position": "bottom-left",
+              "color": "#01912f",
+              "text_color": "#ffffff"
+            },
+            {
+              "text": "● Live",
+              "position": "bottom-right",
+              "color": "#E73131",
+              "text_color": "#ffffff"
+            }
+          ],
+          "share": { "url": "https://vbtv.pro/match/vf0mv5G" },
+          "remote_data": { "url": "https://vbtv.pro/match/vf0mv5G" },
+          "org_metadata": {
+            "image": "https://img-90p.4shares.live/mvb/20251101/bg_vf0mv5G_1761963841158.webp",
+            "title": "Fulham vs Wolves | 22:00 01/11",
+            "description": "Fulham vs Wolves | 22:00 01/11"
+          }
+        },
+        {
+          "id": "5bSyUKq",
+          "name": "⚽ AFC Ajax vs SC Heerenveen | 22:30 01/11",
+          "type": "single",
+          "display": "thumbnail-only",
+          "image": {
+            "padding": 1,
+            "background_color": "#ececec",
+            "display": "contain",
+            "url": "https://img-90p.4shares.live/mvb/20251101/bg_5bSyUKq_1761993361382.webp",
+            "width": 760,
+            "height": 616
+          },
+          "enable_detail": false,
+          "sources": [],
+          "labels": [
+            {
+              "text": "👨‍💼 Nhà đài",
+              "position": "bottom-left",
+              "color": "#01912f",
+              "text_color": "#ffffff"
+            },
+            {
+              "text": "● Live",
+              "position": "bottom-right",
+              "color": "#E73131",
+              "text_color": "#ffffff"
+            }
+          ],
+          "share": { "url": "https://vbtv.pro/match/5bSyUKq" },
+          "remote_data": { "url": "https://vbtv.pro/match/5bSyUKq" },
+          "org_metadata": {
+            "image": "https://img-90p.4shares.live/mvb/20251101/bg_5bSyUKq_1761993361382.webp",
+            "title": "AFC Ajax vs SC Heerenveen | 22:30 01/11",
+            "description": "AFC Ajax vs SC Heerenveen | 22:30 01/11"
+          }
+        },
+        {
+          "id": "jvhQL4d",
+          "name": "⚽ Singha GB Kanchanaburi vs Ayutthaya United | 18:30 01/11",
+          "type": "single",
+          "display": "thumbnail-only",
+          "image": {
+            "padding": 1,
+            "background_color": "#ececec",
+            "display": "contain",
+            "url": "https://img-90p.4shares.live/mvb/20251101/bg_jvhQL4d_1761996781499.webp",
+            "width": 760,
+            "height": 616
+          },
+          "enable_detail": false,
+          "sources": [],
+          "labels": [
+            {
+              "text": "Cỏ",
+              "position": "bottom-left",
+              "color": "#ffffff",
+              "text_color": "#01912f"
+            },
+            {
+              "text": "● Live",
+              "position": "bottom-right",
+              "color": "#E73131",
+              "text_color": "#ffffff"
+            },
+            {
+              "text": "",
+              "position": "center-center",
+              "color": "#00ffffff",
+              "text_color": "#ffffff"
+            },
+            {
+              "text": "1 - 2",
+              "position": "center-center",
+              "color": "#ffd042",
+              "text_color": "#000000"
+            },
+            {
+              "text": "90+",
+              "position": "center-center",
+              "color": "#00d345",
+              "text_color": "#ffffff"
+            }
+          ],
+          "share": { "url": "https://vbtv.pro/match/jvhQL4d" },
+          "remote_data": { "url": "https://vbtv.pro/match/jvhQL4d" },
+          "org_metadata": {
+            "image": "https://img-90p.4shares.live/mvb/20251101/bg_jvhQL4d_1761996781499.webp",
+            "title": "Singha GB Kanchanaburi vs Ayutthaya United | 18:30 01/11",
+            "description": "Singha GB Kanchanaburi vs Ayutthaya United | 18:30 01/11"
+          }
+        },
+        {
+          "id": "YuiiNgG",
+          "name": "⚽ Meizhou Hakka vs Dalian Duxing Football Club | 18:35 01/11",
+          "type": "single",
+          "display": "thumbnail-only",
+          "image": {
+            "padding": 1,
+            "background_color": "#ececec",
+            "display": "contain",
+            "url": "https://img-90p.4shares.live/mvb/20251101/bg_YuiiNgG_1761996961140.webp",
+            "width": 760,
+            "height": 616
+          },
+          "enable_detail": false,
+          "sources": [],
+          "labels": [
+            {
+              "text": "Cỏ",
+              "position": "bottom-left",
+              "color": "#ffffff",
+              "text_color": "#01912f"
+            },
+            {
+              "text": "● Live",
+              "position": "bottom-right",
+              "color": "#E73131",
+              "text_color": "#ffffff"
+            },
+            {
+              "text": "",
+              "position": "center-center",
+              "color": "#00ffffff",
+              "text_color": "#ffffff"
+            },
+            {
+              "text": "2 - 2",
+              "position": "center-center",
+              "color": "#ffd042",
+              "text_color": "#000000"
+            },
+            {
+              "text": "90+",
+              "position": "center-center",
+              "color": "#00d345",
+              "text_color": "#ffffff"
+            }
+          ],
+          "share": { "url": "https://vbtv.pro/match/YuiiNgG" },
+          "remote_data": { "url": "https://vbtv.pro/match/YuiiNgG" },
+          "org_metadata": {
+            "image": "https://img-90p.4shares.live/mvb/20251101/bg_YuiiNgG_1761996961140.webp",
+            "title": "Meizhou Hakka vs Dalian Duxing Football Club | 18:35 01/11",
+            "description": "Meizhou Hakka vs Dalian Duxing Football Club | 18:35 01/11"
+          }
+        },
+        {
+          "id": "o2nQaAb",
+          "name": "⚽ Winner SF1 vs Winner SF2 | 18:35 01/11",
+          "type": "single",
+          "display": "thumbnail-only",
+          "image": {
+            "padding": 1,
+            "background_color": "#ececec",
+            "display": "contain",
+            "url": "https://img-90p.4shares.live/mvb/20251101/bg_o2nQaAb_1761997141482.webp",
+            "width": 760,
+            "height": 616
+          },
+          "enable_detail": false,
+          "sources": [],
+          "labels": [
+            {
+              "text": "Cỏ",
+              "position": "bottom-left",
+              "color": "#ffffff",
+              "text_color": "#01912f"
+            },
+            {
+              "text": "● Live",
+              "position": "bottom-right",
+              "color": "#E73131",
+              "text_color": "#ffffff"
+            },
+            {
+              "text": "",
+              "position": "center-center",
+              "color": "#00ffffff",
+              "text_color": "#ffffff"
+            },
+            {
+              "text": "0 - 0",
+              "position": "center-center",
+              "color": "#ffd042",
+              "text_color": "#000000"
+            },
+            {
+              "text": "Penalty",
+              "position": "center-center",
+              "color": "#00d345",
+              "text_color": "#ffffff"
+            }
+          ],
+          "share": { "url": "https://vbtv.pro/match/o2nQaAb" },
+          "remote_data": { "url": "https://vbtv.pro/match/o2nQaAb" },
+          "org_metadata": {
+            "image": "https://img-90p.4shares.live/mvb/20251101/bg_o2nQaAb_1761997141482.webp",
+            "title": "Winner SF1 vs Winner SF2 | 18:35 01/11",
+            "description": "Winner SF1 vs Winner SF2 | 18:35 01/11"
+          }
+        },
+        {
+          "id": "xEuhb4b",
+          "name": "⚽ Hertha Berlin vs Dynamo Dresden | 19:00 01/11",
+          "type": "single",
+          "display": "thumbnail-only",
+          "image": {
+            "padding": 1,
+            "background_color": "#ececec",
+            "display": "contain",
+            "url": "https://img-90p.4shares.live/mvb/20251101/bg_xEuhb4b_1761415203006.webp",
+            "width": 760,
+            "height": 616
+          },
+          "enable_detail": false,
+          "sources": [],
+          "labels": [
+            {
+              "text": "Cỏ",
+              "position": "bottom-left",
+              "color": "#ffffff",
+              "text_color": "#01912f"
+            },
+            {
+              "text": "● Live",
+              "position": "bottom-right",
+              "color": "#E73131",
+              "text_color": "#ffffff"
+            },
+            {
+              "text": "",
+              "position": "center-center",
+              "color": "#00ffffff",
+              "text_color": "#ffffff"
+            },
+            {
+              "text": "2 - 0",
+              "position": "center-center",
+              "color": "#ffd042",
+              "text_color": "#000000"
+            },
+            {
+              "text": "70'",
+              "position": "center-center",
+              "color": "#00d345",
+              "text_color": "#ffffff"
+            }
+          ],
+          "share": { "url": "https://vbtv.pro/match/xEuhb4b" },
+          "remote_data": { "url": "https://vbtv.pro/match/xEuhb4b" },
+          "org_metadata": {
+            "image": "https://img-90p.4shares.live/mvb/20251101/bg_xEuhb4b_1761415203006.webp",
+            "title": "Hertha Berlin vs Dynamo Dresden | 19:00 01/11",
+            "description": "Hertha Berlin vs Dynamo Dresden | 19:00 01/11"
+          }
+        },
+        {
+          "id": "nanRYRK",
+          "name": "⚽ Nurnberg vs Eintracht Braunschweig | 19:00 01/11",
+          "type": "single",
+          "display": "thumbnail-only",
+          "image": {
+            "padding": 1,
+            "background_color": "#ececec",
+            "display": "contain",
+            "url": "https://img-90p.4shares.live/mvb/20251101/bg_nanRYRK_1761588182115.webp",
+            "width": 760,
+            "height": 616
+          },
+          "enable_detail": false,
+          "sources": [],
+          "labels": [
+            {
+              "text": "Cỏ",
+              "position": "bottom-left",
+              "color": "#ffffff",
+              "text_color": "#01912f"
+            },
+            {
+              "text": "● Live",
+              "position": "bottom-right",
+              "color": "#E73131",
+              "text_color": "#ffffff"
+            },
+            {
+              "text": "",
+              "position": "center-center",
+              "color": "#00ffffff",
+              "text_color": "#ffffff"
+            },
+            {
+              "text": "2 - 1",
+              "position": "center-center",
+              "color": "#ffd042",
+              "text_color": "#000000"
+            },
+            {
+              "text": "68'",
+              "position": "center-center",
+              "color": "#00d345",
+              "text_color": "#ffffff"
+            }
+          ],
+          "share": { "url": "https://vbtv.pro/match/nanRYRK" },
+          "remote_data": { "url": "https://vbtv.pro/match/nanRYRK" },
+          "org_metadata": {
+            "image": "https://img-90p.4shares.live/mvb/20251101/bg_nanRYRK_1761588182115.webp",
+            "title": "Nurnberg vs Eintracht Braunschweig | 19:00 01/11",
+            "description": "Nurnberg vs Eintracht Braunschweig | 19:00 01/11"
+          }
+        },
+        {
+          "id": "UvkzmSs",
+          "name": "⚽ Bali United vs Persib Bandung | 19:00 01/11",
+          "type": "single",
+          "display": "thumbnail-only",
+          "image": {
+            "padding": 1,
+            "background_color": "#ececec",
+            "display": "contain",
+            "url": "https://img-90p.4shares.live/mvb/20251101/bg_UvkzmSs_1761998581447.webp",
+            "width": 760,
+            "height": 616
+          },
+          "enable_detail": false,
+          "sources": [],
+          "labels": [
+            {
+              "text": "Cỏ",
+              "position": "bottom-left",
+              "color": "#ffffff",
+              "text_color": "#01912f"
+            },
+            {
+              "text": "● Live",
+              "position": "bottom-right",
+              "color": "#E73131",
+              "text_color": "#ffffff"
+            },
+            {
+              "text": "",
+              "position": "center-center",
+              "color": "#00ffffff",
+              "text_color": "#ffffff"
+            },
+            {
+              "text": "0 - 0",
+              "position": "center-center",
+              "color": "#ffd042",
+              "text_color": "#000000"
+            },
+            {
+              "text": "72'",
+              "position": "center-center",
+              "color": "#00d345",
+              "text_color": "#ffffff"
+            }
+          ],
+          "share": { "url": "https://vbtv.pro/match/UvkzmSs" },
+          "remote_data": { "url": "https://vbtv.pro/match/UvkzmSs" },
+          "org_metadata": {
+            "image": "https://img-90p.4shares.live/mvb/20251101/bg_UvkzmSs_1761998581447.webp",
+            "title": "Bali United vs Persib Bandung | 19:00 01/11",
+            "description": "Bali United vs Persib Bandung | 19:00 01/11"
+          }
+        },
+        {
+          "id": "psiLNHH",
+          "name": "⚽ Manchester City (w) vs West Ham United (w) | 19:00 01/11",
+          "type": "single",
+          "display": "thumbnail-only",
+          "image": {
+            "padding": 1,
+            "background_color": "#ececec",
+            "display": "contain",
+            "url": "https://img-90p.4shares.live/mvb/20251101/bg_psiLNHH_1761998581447.webp",
+            "width": 760,
+            "height": 616
+          },
+          "enable_detail": false,
+          "sources": [],
+          "labels": [
+            {
+              "text": "Cỏ",
+              "position": "bottom-left",
+              "color": "#ffffff",
+              "text_color": "#01912f"
+            },
+            {
+              "text": "● Live",
+              "position": "bottom-right",
+              "color": "#E73131",
+              "text_color": "#ffffff"
+            },
+            {
+              "text": "",
+              "position": "center-center",
+              "color": "#00ffffff",
+              "text_color": "#ffffff"
+            },
+            {
+              "text": "1 - 0",
+              "position": "center-center",
+              "color": "#ffd042",
+              "text_color": "#000000"
+            },
+            {
+              "text": "67'",
+              "position": "center-center",
+              "color": "#00d345",
+              "text_color": "#ffffff"
+            }
+          ],
+          "share": { "url": "https://vbtv.pro/match/psiLNHH" },
+          "remote_data": { "url": "https://vbtv.pro/match/psiLNHH" },
+          "org_metadata": {
+            "image": "https://img-90p.4shares.live/mvb/20251101/bg_psiLNHH_1761998581447.webp",
+            "title": "Manchester City (w) vs West Ham United (w) | 19:00 01/11",
+            "description": "Manchester City (w) vs West Ham United (w) | 19:00 01/11"
+          }
+        },
+        {
+          "id": "qqWcZGj",
+          "name": "⚽ Chelsea FC (w) vs London City Lionesses (w) | 19:00 01/11",
+          "type": "single",
+          "display": "thumbnail-only",
+          "image": {
+            "padding": 1,
+            "background_color": "#ececec",
+            "display": "contain",
+            "url": "https://img-90p.4shares.live/mvb/20251101/bg_qqWcZGj_1761998581447.webp",
+            "width": 760,
+            "height": 616
+          },
+          "enable_detail": false,
+          "sources": [],
+          "labels": [
+            {
+              "text": "Cỏ",
+              "position": "bottom-left",
+              "color": "#ffffff",
+              "text_color": "#01912f"
+            },
+            {
+              "text": "● Live",
+              "position": "bottom-right",
+              "color": "#E73131",
+              "text_color": "#ffffff"
+            },
+            {
+              "text": "",
+              "position": "center-center",
+              "color": "#00ffffff",
+              "text_color": "#ffffff"
+            },
+            {
+              "text": "1 - 0",
+              "position": "center-center",
+              "color": "#ffd042",
+              "text_color": "#000000"
+            },
+            {
+              "text": "73'",
+              "position": "center-center",
+              "color": "#00d345",
+              "text_color": "#ffffff"
+            }
+          ],
+          "share": { "url": "https://vbtv.pro/match/qqWcZGj" },
+          "remote_data": { "url": "https://vbtv.pro/match/qqWcZGj" },
+          "org_metadata": {
+            "image": "https://img-90p.4shares.live/mvb/20251101/bg_qqWcZGj_1761998581447.webp",
+            "title": "Chelsea FC (w) vs London City Lionesses (w) | 19:00 01/11",
+            "description": "Chelsea FC (w) vs London City Lionesses (w) | 19:00 01/11"
+          }
+        },
+        {
+          "id": "6tEdd1o",
+          "name": "⚽ Svay Rieng FC vs Manila Digger FC | 19:00 01/11",
+          "type": "single",
+          "display": "thumbnail-only",
+          "image": {
+            "padding": 1,
+            "background_color": "#ececec",
+            "display": "contain",
+            "url": "https://img-90p.4shares.live/mvb/20251101/bg_6tEdd1o_1761998581447.webp",
+            "width": 760,
+            "height": 616
+          },
+          "enable_detail": false,
+          "sources": [],
+          "labels": [
+            {
+              "text": "Cỏ",
+              "position": "bottom-left",
+              "color": "#ffffff",
+              "text_color": "#01912f"
+            },
+            {
+              "text": "● Live",
+              "position": "bottom-right",
+              "color": "#E73131",
+              "text_color": "#ffffff"
+            },
+            {
+              "text": "",
+              "position": "center-center",
+              "color": "#00ffffff",
+              "text_color": "#ffffff"
+            },
+            {
+              "text": "2 - 1",
+              "position": "center-center",
+              "color": "#ffd042",
+              "text_color": "#000000"
+            },
+            {
+              "text": "71'",
+              "position": "center-center",
+              "color": "#00d345",
+              "text_color": "#ffffff"
+            }
+          ],
+          "share": { "url": "https://vbtv.pro/match/6tEdd1o" },
+          "remote_data": { "url": "https://vbtv.pro/match/6tEdd1o" },
+          "org_metadata": {
+            "image": "https://img-90p.4shares.live/mvb/20251101/bg_6tEdd1o_1761998581447.webp",
+            "title": "Svay Rieng FC vs Manila Digger FC | 19:00 01/11",
+            "description": "Svay Rieng FC vs Manila Digger FC | 19:00 01/11"
+          }
+        },
+        {
+          "id": "LUlK1XM",
+          "name": "⚽ Dewa United FC vs Shan United | 19:00 01/11",
+          "type": "single",
+          "display": "thumbnail-only",
+          "image": {
+            "padding": 1,
+            "background_color": "#ececec",
+            "display": "contain",
+            "url": "https://img-90p.4shares.live/mvb/20251101/bg_LUlK1XM_1761998581447.webp",
+            "width": 760,
+            "height": 616
+          },
+          "enable_detail": false,
+          "sources": [],
+          "labels": [
+            {
+              "text": "Cỏ",
+              "position": "bottom-left",
+              "color": "#ffffff",
+              "text_color": "#01912f"
+            },
+            {
+              "text": "● Live",
+              "position": "bottom-right",
+              "color": "#E73131",
+              "text_color": "#ffffff"
+            },
+            {
+              "text": "",
+              "position": "center-center",
+              "color": "#00ffffff",
+              "text_color": "#ffffff"
+            },
+            {
+              "text": "4 - 1",
+              "position": "center-center",
+              "color": "#ffd042",
+              "text_color": "#000000"
+            },
+            {
+              "text": "75'",
+              "position": "center-center",
+              "color": "#00d345",
+              "text_color": "#ffffff"
+            }
+          ],
+          "share": { "url": "https://vbtv.pro/match/LUlK1XM" },
+          "remote_data": { "url": "https://vbtv.pro/match/LUlK1XM" },
+          "org_metadata": {
+            "image": "https://img-90p.4shares.live/mvb/20251101/bg_LUlK1XM_1761998581447.webp",
+            "title": "Dewa United FC vs Shan United | 19:00 01/11",
+            "description": "Dewa United FC vs Shan United | 19:00 01/11"
+          }
+        },
+        {
+          "id": "yNHFe2V",
+          "name": "⚽ Saxan Ceadir Lunga vs Dacia-Buiucani | 19:00 01/11",
+          "type": "single",
+          "display": "thumbnail-only",
+          "image": {
+            "padding": 1,
+            "background_color": "#ececec",
+            "display": "contain",
+            "url": "https://img-90p.4shares.live/mvb/20251101/bg_yNHFe2V_1761998581447.webp",
+            "width": 760,
+            "height": 616
+          },
+          "enable_detail": false,
+          "sources": [],
+          "labels": [
+            {
+              "text": "Cỏ",
+              "position": "bottom-left",
+              "color": "#ffffff",
+              "text_color": "#01912f"
+            },
+            {
+              "text": "● Live",
+              "position": "bottom-right",
+              "color": "#E73131",
+              "text_color": "#ffffff"
+            },
+            {
+              "text": "",
+              "position": "center-center",
+              "color": "#00ffffff",
+              "text_color": "#ffffff"
+            },
+            {
+              "text": "2 - 1",
+              "position": "center-center",
+              "color": "#ffd042",
+              "text_color": "#000000"
+            },
+            {
+              "text": "75'",
+              "position": "center-center",
+              "color": "#00d345",
+              "text_color": "#ffffff"
+            }
+          ],
+          "share": { "url": "https://vbtv.pro/match/yNHFe2V" },
+          "remote_data": { "url": "https://vbtv.pro/match/yNHFe2V" },
+          "org_metadata": {
+            "image": "https://img-90p.4shares.live/mvb/20251101/bg_yNHFe2V_1761998581447.webp",
+            "title": "Saxan Ceadir Lunga vs Dacia-Buiucani | 19:00 01/11",
+            "description": "Saxan Ceadir Lunga vs Dacia-Buiucani | 19:00 01/11"
+          }
+        },
+        {
+          "id": "B4LinEt",
+          "name": "⚽ Norwich City vs Hull City | 19:30 01/11",
+          "type": "single",
+          "display": "thumbnail-only",
+          "image": {
+            "padding": 1,
+            "background_color": "#ececec",
+            "display": "contain",
+            "url": "https://img-90p.4shares.live/mvb/20251101/bg_B4LinEt_1761415255032.webp",
+            "width": 760,
+            "height": 616
+          },
+          "enable_detail": false,
+          "sources": [],
+          "labels": [
+            {
+              "text": "Cỏ",
+              "position": "bottom-left",
+              "color": "#ffffff",
+              "text_color": "#01912f"
+            },
+            {
+              "text": "● Live",
+              "position": "bottom-right",
+              "color": "#E73131",
+              "text_color": "#ffffff"
+            },
+            {
+              "text": "",
+              "position": "center-center",
+              "color": "#00ffffff",
+              "text_color": "#ffffff"
+            },
+            {
+              "text": "0 - 0",
+              "position": "center-center",
+              "color": "#ffd042",
+              "text_color": "#000000"
+            },
+            {
+              "text": "HT",
+              "position": "center-center",
+              "color": "#00d345",
+              "text_color": "#ffffff"
+            }
+          ],
+          "share": { "url": "https://vbtv.pro/match/B4LinEt" },
+          "remote_data": { "url": "https://vbtv.pro/match/B4LinEt" },
+          "org_metadata": {
+            "image": "https://img-90p.4shares.live/mvb/20251101/bg_B4LinEt_1761415255032.webp",
+            "title": "Norwich City vs Hull City | 19:30 01/11",
+            "description": "Norwich City vs Hull City | 19:30 01/11"
+          }
+        },
+        {
+          "id": "2nXC2Ea",
+          "name": "⚽ Masfut vs Al-Jazira Al-Hamra | 19:45 01/11",
+          "type": "single",
+          "display": "thumbnail-only",
+          "image": {
+            "padding": 1,
+            "background_color": "#ececec",
+            "display": "contain",
+            "url": "https://img-90p.4shares.live/mvb/20251101/bg_2nXC2Ea_1762001281566.webp",
+            "width": 760,
+            "height": 616
+          },
+          "enable_detail": false,
+          "sources": [],
+          "labels": [
+            {
+              "text": "Cỏ",
+              "position": "bottom-left",
+              "color": "#ffffff",
+              "text_color": "#01912f"
+            },
+            {
+              "text": "● Live",
+              "position": "bottom-right",
+              "color": "#E73131",
+              "text_color": "#ffffff"
+            },
+            {
+              "text": "",
+              "position": "center-center",
+              "color": "#00ffffff",
+              "text_color": "#ffffff"
+            },
+            {
+              "text": "1 - 2",
+              "position": "center-center",
+              "color": "#ffd042",
+              "text_color": "#000000"
+            },
+            {
+              "text": "45'",
+              "position": "center-center",
+              "color": "#00d345",
+              "text_color": "#ffffff"
+            }
+          ],
+          "share": { "url": "https://vbtv.pro/match/2nXC2Ea" },
+          "remote_data": { "url": "https://vbtv.pro/match/2nXC2Ea" },
+          "org_metadata": {
+            "image": "https://img-90p.4shares.live/mvb/20251101/bg_2nXC2Ea_1762001281566.webp",
+            "title": "Masfut vs Al-Jazira Al-Hamra | 19:45 01/11",
+            "description": "Masfut vs Al-Jazira Al-Hamra | 19:45 01/11"
+          }
+        },
+        {
+          "id": "Yu39eKl",
+          "name": "⚽ Gulf United vs Ahli Al-Fujirah | 19:45 01/11",
+          "type": "single",
+          "display": "thumbnail-only",
+          "image": {
+            "padding": 1,
+            "background_color": "#ececec",
+            "display": "contain",
+            "url": "https://img-90p.4shares.live/mvb/20251101/bg_Yu39eKl_1762001281566.webp",
+            "width": 760,
+            "height": 616
+          },
+          "enable_detail": false,
+          "sources": [],
+          "labels": [
+            {
+              "text": "Cỏ",
+              "position": "bottom-left",
+              "color": "#ffffff",
+              "text_color": "#01912f"
+            },
+            {
+              "text": "● Live",
+              "position": "bottom-right",
+              "color": "#E73131",
+              "text_color": "#ffffff"
+            },
+            {
+              "text": "",
+              "position": "center-center",
+              "color": "#00ffffff",
+              "text_color": "#ffffff"
+            },
+            {
+              "text": "1 - 0",
+              "position": "center-center",
+              "color": "#ffd042",
+              "text_color": "#000000"
+            },
+            {
+              "text": "44'",
+              "position": "center-center",
+              "color": "#00d345",
+              "text_color": "#ffffff"
+            }
+          ],
+          "share": { "url": "https://vbtv.pro/match/Yu39eKl" },
+          "remote_data": { "url": "https://vbtv.pro/match/Yu39eKl" },
+          "org_metadata": {
+            "image": "https://img-90p.4shares.live/mvb/20251101/bg_Yu39eKl_1762001281566.webp",
+            "title": "Gulf United vs Ahli Al-Fujirah | 19:45 01/11",
+            "description": "Gulf United vs Ahli Al-Fujirah | 19:45 01/11"
+          }
+        },
+        {
+          "id": "wOcVw4F",
+          "name": "⚽ TSV 1860 Munchen vs Energie Cottbus | 20:00 01/11",
+          "type": "single",
+          "display": "thumbnail-only",
+          "image": {
+            "padding": 1,
+            "background_color": "#ececec",
+            "display": "contain",
+            "url": "https://img-90p.4shares.live/mvb/20251101/bg_wOcVw4F_1761994981435.webp",
+            "width": 760,
+            "height": 616
+          },
+          "enable_detail": false,
+          "sources": [],
+          "labels": [
+            {
+              "text": "Cỏ",
+              "position": "bottom-left",
+              "color": "#ffffff",
+              "text_color": "#01912f"
+            },
+            {
+              "text": "● Live",
+              "position": "bottom-right",
+              "color": "#E73131",
+              "text_color": "#ffffff"
+            },
+            {
+              "text": "",
+              "position": "center-center",
+              "color": "#00ffffff",
+              "text_color": "#ffffff"
+            },
+            {
+              "text": "0 - 0",
+              "position": "center-center",
+              "color": "#ffd042",
+              "text_color": "#000000"
+            },
+            {
+              "text": "27'",
+              "position": "center-center",
+              "color": "#00d345",
+              "text_color": "#ffffff"
+            }
+          ],
+          "share": { "url": "https://vbtv.pro/match/wOcVw4F" },
+          "remote_data": { "url": "https://vbtv.pro/match/wOcVw4F" },
+          "org_metadata": {
+            "image": "https://img-90p.4shares.live/mvb/20251101/bg_wOcVw4F_1761994981435.webp",
+            "title": "TSV 1860 Munchen vs Energie Cottbus | 20:00 01/11",
+            "description": "TSV 1860 Munchen vs Energie Cottbus | 20:00 01/11"
+          }
+        },
+        {
+          "id": "CZfNPyP",
+          "name": "⚽ FC Neftci Baku vs FK Kapaz Ganca | 20:00 01/11",
+          "type": "single",
+          "display": "thumbnail-only",
+          "image": {
+            "padding": 1,
+            "background_color": "#ececec",
+            "display": "contain",
+            "url": "https://img-90p.4shares.live/mvb/20251101/bg_CZfNPyP_1762002181234.webp",
+            "width": 760,
+            "height": 616
+          },
+          "enable_detail": false,
+          "sources": [],
+          "labels": [
+            {
+              "text": "Cỏ",
+              "position": "bottom-left",
+              "color": "#ffffff",
+              "text_color": "#01912f"
+            },
+            {
+              "text": "● Live",
+              "position": "bottom-right",
+              "color": "#E73131",
+              "text_color": "#ffffff"
+            },
+            {
+              "text": "",
+              "position": "center-center",
+              "color": "#00ffffff",
+              "text_color": "#ffffff"
+            },
+            {
+              "text": "2 - 0",
+              "position": "center-center",
+              "color": "#ffd042",
+              "text_color": "#000000"
+            },
+            {
+              "text": "30'",
+              "position": "center-center",
+              "color": "#00d345",
+              "text_color": "#ffffff"
+            }
+          ],
+          "share": { "url": "https://vbtv.pro/match/CZfNPyP" },
+          "remote_data": { "url": "https://vbtv.pro/match/CZfNPyP" },
+          "org_metadata": {
+            "image": "https://img-90p.4shares.live/mvb/20251101/bg_CZfNPyP_1762002181234.webp",
+            "title": "FC Neftci Baku vs FK Kapaz Ganca | 20:00 01/11",
+            "description": "FC Neftci Baku vs FK Kapaz Ganca | 20:00 01/11"
+          }
+        },
+        {
+          "id": "EzcAH0d",
+          "name": "⚽ Club Atletico Progreso vs Torque | 20:00 01/11",
+          "type": "single",
+          "display": "thumbnail-only",
+          "image": {
+            "padding": 1,
+            "background_color": "#ececec",
+            "display": "contain",
+            "url": "https://img-90p.4shares.live/mvb/20251101/bg_EzcAH0d_1762002541699.webp",
+            "width": 760,
+            "height": 616
+          },
+          "enable_detail": false,
+          "sources": [],
+          "labels": [
+            {
+              "text": "Cỏ",
+              "position": "bottom-left",
+              "color": "#ffffff",
+              "text_color": "#01912f"
+            },
+            {
+              "text": "● Live",
+              "position": "bottom-right",
+              "color": "#E73131",
+              "text_color": "#ffffff"
+            },
+            {
+              "text": "",
+              "position": "center-center",
+              "color": "#00ffffff",
+              "text_color": "#ffffff"
+            },
+            {
+              "text": "0 - 1",
+              "position": "center-center",
+              "color": "#ffd042",
+              "text_color": "#000000"
+            },
+            {
+              "text": "29'",
+              "position": "center-center",
+              "color": "#00d345",
+              "text_color": "#ffffff"
+            }
+          ],
+          "share": { "url": "https://vbtv.pro/match/EzcAH0d" },
+          "remote_data": { "url": "https://vbtv.pro/match/EzcAH0d" },
+          "org_metadata": {
+            "image": "https://img-90p.4shares.live/mvb/20251101/bg_EzcAH0d_1762002541699.webp",
+            "title": "Club Atletico Progreso vs Torque | 20:00 01/11",
+            "description": "Club Atletico Progreso vs Torque | 20:00 01/11"
+          }
+        },
+        {
+          "id": "91RfI0c",
+          "name": "⚽ Reims vs USL Dunkerque | 20:00 01/11",
+          "type": "single",
+          "display": "thumbnail-only",
+          "image": {
+            "padding": 1,
+            "background_color": "#ececec",
+            "display": "contain",
+            "url": "https://img-90p.4shares.live/mvb/20251101/bg_91RfI0c_1762002721333.webp",
+            "width": 760,
+            "height": 616
+          },
+          "enable_detail": false,
+          "sources": [],
+          "labels": [
+            {
+              "text": "Cỏ",
+              "position": "bottom-left",
+              "color": "#ffffff",
+              "text_color": "#01912f"
+            },
+            {
+              "text": "● Live",
+              "position": "bottom-right",
+              "color": "#E73131",
+              "text_color": "#ffffff"
+            },
+            {
+              "text": "",
+              "position": "center-center",
+              "color": "#00ffffff",
+              "text_color": "#ffffff"
+            },
+            {
+              "text": "1 - 0",
+              "position": "center-center",
+              "color": "#ffd042",
+              "text_color": "#000000"
+            },
+            {
+              "text": "30'",
+              "position": "center-center",
+              "color": "#00d345",
+              "text_color": "#ffffff"
+            }
+          ],
+          "share": { "url": "https://vbtv.pro/match/91RfI0c" },
+          "remote_data": { "url": "https://vbtv.pro/match/91RfI0c" },
+          "org_metadata": {
+            "image": "https://img-90p.4shares.live/mvb/20251101/bg_91RfI0c_1762002721333.webp",
+            "title": "Reims vs USL Dunkerque | 20:00 01/11",
+            "description": "Reims vs USL Dunkerque | 20:00 01/11"
+          }
+        },
+        {
+          "id": "56IczQY",
+          "name": "⚽ Slavia Mozyr vs Naftan Novopolock | 20:15 01/11",
+          "type": "single",
+          "display": "thumbnail-only",
+          "image": {
+            "padding": 1,
+            "background_color": "#ececec",
+            "display": "contain",
+            "url": "https://img-90p.4shares.live/mvb/20251101/bg_56IczQY_1762003261442.webp",
+            "width": 760,
+            "height": 616
+          },
+          "enable_detail": false,
+          "sources": [],
+          "labels": [
+            {
+              "text": "Cỏ",
+              "position": "bottom-left",
+              "color": "#ffffff",
+              "text_color": "#01912f"
+            },
+            {
+              "text": "● Live",
+              "position": "bottom-right",
+              "color": "#E73131",
+              "text_color": "#ffffff"
+            },
+            {
+              "text": "",
+              "position": "center-center",
+              "color": "#00ffffff",
+              "text_color": "#ffffff"
+            },
+            {
+              "text": "1 - 0",
+              "position": "center-center",
+              "color": "#ffd042",
+              "text_color": "#000000"
+            },
+            {
+              "text": "15'",
+              "position": "center-center",
+              "color": "#00d345",
+              "text_color": "#ffffff"
+            }
+          ],
+          "share": { "url": "https://vbtv.pro/match/56IczQY" },
+          "remote_data": { "url": "https://vbtv.pro/match/56IczQY" },
+          "org_metadata": {
+            "image": "https://img-90p.4shares.live/mvb/20251101/bg_56IczQY_1762003261442.webp",
+            "title": "Slavia Mozyr vs Naftan Novopolock | 20:15 01/11",
+            "description": "Slavia Mozyr vs Naftan Novopolock | 20:15 01/11"
+          }
+        },
+        {
+          "id": "LBMECOM",
+          "name": "⚽ Atletico Madrid vs Sevilla | 22:15 01/11",
+          "type": "single",
+          "display": "thumbnail-only",
+          "image": {
+            "padding": 1,
+            "background_color": "#ececec",
+            "display": "contain",
+            "url": "https://img-90p.4shares.live/mvb/20251101/bg_LBMECOM_1761415344828.webp",
+            "width": 760,
+            "height": 616
+          },
+          "enable_detail": false,
+          "sources": [],
+          "labels": [
+            {
+              "text": "👨‍💼 Người Già",
+              "position": "bottom-left",
+              "color": "#01912f",
+              "text_color": "#ffffff"
+            }
+          ],
+          "share": { "url": "https://vbtv.pro/match/LBMECOM" },
+          "remote_data": { "url": "https://vbtv.pro/match/LBMECOM" },
+          "org_metadata": {
+            "image": "https://img-90p.4shares.live/mvb/20251101/bg_LBMECOM_1761415344828.webp",
+            "title": "Atletico Madrid vs Sevilla | 22:15 01/11",
+            "description": "Atletico Madrid vs Sevilla | 22:15 01/11"
+          }
+        },
+        {
+          "id": "dyaVzwR",
+          "name": "⚽ Paris Saint Germain (PSG) vs Nice | 23:00 01/11",
+          "type": "single",
+          "display": "thumbnail-only",
+          "image": {
+            "padding": 1,
+            "background_color": "#ececec",
+            "display": "contain",
+            "url": "https://img-90p.4shares.live/mvb/20251101/bg_dyaVzwR_1761415393874.webp",
+            "width": 760,
+            "height": 616
+          },
+          "enable_detail": false,
+          "sources": [],
+          "labels": [
+            {
+              "text": "👨‍💼 Người Kiến",
+              "position": "bottom-left",
+              "color": "#01912f",
+              "text_color": "#ffffff"
+            }
+          ],
+          "share": { "url": "https://vbtv.pro/match/dyaVzwR" },
+          "remote_data": { "url": "https://vbtv.pro/match/dyaVzwR" },
+          "org_metadata": {
+            "image": "https://img-90p.4shares.live/mvb/20251101/bg_dyaVzwR_1761415393874.webp",
+            "title": "Paris Saint Germain (PSG) vs Nice | 23:00 01/11",
+            "description": "Paris Saint Germain (PSG) vs Nice | 23:00 01/11"
+          }
+        },
+        {
+          "id": "UESkzKk",
+          "name": "⚽ Napoli vs Como | 00:00 02/11/2025",
+          "type": "single",
+          "display": "thumbnail-only",
+          "image": {
+            "padding": 1,
+            "background_color": "#ececec",
+            "display": "contain",
+            "url": "https://img-90p.4shares.live/mvb/20251102/bg_UESkzKk_1761963841158.webp",
+            "width": 760,
+            "height": 616
+          },
+          "enable_detail": false,
+          "sources": [],
+          "labels": [
+            {
+              "text": "👨‍💼 Mèo Ú",
+              "position": "bottom-left",
+              "color": "#01912f",
+              "text_color": "#ffffff"
+            }
+          ],
+          "share": { "url": "https://vbtv.pro/match/UESkzKk" },
+          "remote_data": { "url": "https://vbtv.pro/match/UESkzKk" },
+          "org_metadata": {
+            "image": "https://img-90p.4shares.live/mvb/20251102/bg_UESkzKk_1761963841158.webp",
+            "title": "Napoli vs Como | 00:00 02/11/2025",
+            "description": "Napoli vs Como | 00:00 02/11/2025"
+          }
+        },
+        {
+          "id": "nuQ4hJA",
+          "name": "⚽ Galatasaray vs Trabzonspor | 00:00 02/11/2025",
+          "type": "single",
+          "display": "thumbnail-only",
+          "image": {
+            "padding": 1,
+            "background_color": "#ececec",
+            "display": "contain",
+            "url": "https://img-90p.4shares.live/mvb/20251102/bg_nuQ4hJA_1761964021314.webp",
+            "width": 760,
+            "height": 616
+          },
+          "enable_detail": false,
+          "sources": [],
+          "labels": [
+            {
+              "text": "👨‍💼 Phở Bò",
+              "position": "bottom-left",
+              "color": "#01912f",
+              "text_color": "#ffffff"
+            }
+          ],
+          "share": { "url": "https://vbtv.pro/match/nuQ4hJA" },
+          "remote_data": { "url": "https://vbtv.pro/match/nuQ4hJA" },
+          "org_metadata": {
+            "image": "https://img-90p.4shares.live/mvb/20251102/bg_nuQ4hJA_1761964021314.webp",
+            "title": "Galatasaray vs Trabzonspor | 00:00 02/11/2025",
+            "description": "Galatasaray vs Trabzonspor | 00:00 02/11/2025"
+          }
+        },
+        {
+          "id": "r0LhdGR",
+          "name": "⚽ Zenit St. Petersburg vs Lokomotiv Moscow | 00:15 02/11/2025",
+          "type": "single",
+          "display": "thumbnail-only",
+          "image": {
+            "padding": 1,
+            "background_color": "#ececec",
+            "display": "contain",
+            "url": "https://img-90p.4shares.live/mvb/20251102/bg_r0LhdGR_1761501781525.webp",
+            "width": 760,
+            "height": 616
+          },
+          "enable_detail": false,
+          "sources": [],
+          "labels": [
+            {
+              "text": "👨‍💼 Cá Sát Thủ",
+              "position": "bottom-left",
+              "color": "#01912f",
+              "text_color": "#ffffff"
+            }
+          ],
+          "share": { "url": "https://vbtv.pro/match/r0LhdGR" },
+          "remote_data": { "url": "https://vbtv.pro/match/r0LhdGR" },
+          "org_metadata": {
+            "image": "https://img-90p.4shares.live/mvb/20251102/bg_r0LhdGR_1761501781525.webp",
+            "title": "Zenit St. Petersburg vs Lokomotiv Moscow | 00:15 02/11/2025",
+            "description": "Zenit St. Petersburg vs Lokomotiv Moscow | 00:15 02/11/2025"
+          }
+        },
+        {
+          "id": "HswYypP",
+          "name": "⚽ Tottenham Hotspur vs Chelsea | 00:30 02/11/2025",
+          "type": "single",
+          "display": "thumbnail-only",
+          "image": {
+            "padding": 1,
+            "background_color": "#ececec",
+            "display": "contain",
+            "url": "https://img-90p.4shares.live/mvb/20251102/bg_HswYypP_1761964021314.webp",
+            "width": 760,
+            "height": 616
+          },
+          "enable_detail": true,
+          "sources": [],
+          "labels": [
+            {
+              "text": "👨‍💼 2 đầu cầu",
+              "position": "bottom-left",
+              "color": "#dd5916",
+              "text_color": "#ffffff"
+            }
+          ],
+          "share": { "url": "https://vbtv.pro/match/HswYypP" },
+          "remote_data": { "url": "https://vbtv.pro/match/HswYypP" },
+          "org_metadata": {
+            "image": "https://img-90p.4shares.live/mvb/20251102/bg_HswYypP_1761964021314.webp",
+            "title": "Tottenham Hotspur vs Chelsea | 00:30 02/11/2025",
+            "description": "Tottenham Hotspur vs Chelsea | 00:30 02/11/2025"
+          }
+        },
+        {
+          "id": "SRKhRl5",
+          "name": "⚽ Real Sociedad vs Athletic Bilbao | 00:30 02/11/2025",
+          "type": "single",
+          "display": "thumbnail-only",
+          "image": {
+            "padding": 1,
+            "background_color": "#ececec",
+            "display": "contain",
+            "url": "https://img-90p.4shares.live/mvb/20251102/bg_SRKhRl5_1761501781525.webp",
+            "width": 760,
+            "height": 616
+          },
+          "enable_detail": false,
+          "sources": [],
+          "labels": [
+            {
+              "text": "👨‍💼 Bánh Cuốn",
+              "position": "bottom-left",
+              "color": "#01912f",
+              "text_color": "#ffffff"
+            }
+          ],
+          "share": { "url": "https://vbtv.pro/match/SRKhRl5" },
+          "remote_data": { "url": "https://vbtv.pro/match/SRKhRl5" },
+          "org_metadata": {
+            "image": "https://img-90p.4shares.live/mvb/20251102/bg_SRKhRl5_1761501781525.webp",
+            "title": "Real Sociedad vs Athletic Bilbao | 00:30 02/11/2025",
+            "description": "Real Sociedad vs Athletic Bilbao | 00:30 02/11/2025"
+          }
+        },
+        {
+          "id": "qNSKvaY",
+          "name": "⚽ Al Nassr vs Al-Feiha | 00:30 02/11/2025",
+          "type": "single",
+          "display": "thumbnail-only",
+          "image": {
+            "padding": 1,
+            "background_color": "#ececec",
+            "display": "contain",
+            "url": "https://img-90p.4shares.live/mvb/20251102/bg_qNSKvaY_1761501781525.webp",
+            "width": 760,
+            "height": 616
+          },
+          "enable_detail": false,
+          "sources": [],
+          "labels": [
+            {
+              "text": "👨‍💼 Mỳ Tôm",
+              "position": "bottom-left",
+              "color": "#01912f",
+              "text_color": "#ffffff"
+            }
+          ],
+          "share": { "url": "https://vbtv.pro/match/qNSKvaY" },
+          "remote_data": { "url": "https://vbtv.pro/match/qNSKvaY" },
+          "org_metadata": {
+            "image": "https://img-90p.4shares.live/mvb/20251102/bg_qNSKvaY_1761501781525.webp",
+            "title": "Al Nassr vs Al-Feiha | 00:30 02/11/2025",
+            "description": "Al Nassr vs Al-Feiha | 00:30 02/11/2025"
+          }
+        },
+        {
+          "id": "AnzvABi",
+          "name": "⚽ Bayern Munchen vs Bayer Leverkusen | 00:30 02/11/2025",
+          "type": "single",
+          "display": "thumbnail-only",
+          "image": {
+            "padding": 1,
+            "background_color": "#ececec",
+            "display": "contain",
+            "url": "https://img-90p.4shares.live/mvb/20251102/bg_AnzvABi_1761501781525.webp",
+            "width": 760,
+            "height": 616
+          },
+          "enable_detail": true,
+          "sources": [],
+          "labels": [
+            {
+              "text": "👨‍💼 2 đầu cầu",
+              "position": "bottom-left",
+              "color": "#dd5916",
+              "text_color": "#ffffff"
+            }
+          ],
+          "share": { "url": "https://vbtv.pro/match/AnzvABi" },
+          "remote_data": { "url": "https://vbtv.pro/match/AnzvABi" },
+          "org_metadata": {
+            "image": "https://img-90p.4shares.live/mvb/20251102/bg_AnzvABi_1761501781525.webp",
+            "title": "Bayern Munchen vs Bayer Leverkusen | 00:30 02/11/2025",
+            "description": "Bayern Munchen vs Bayer Leverkusen | 00:30 02/11/2025"
+          }
+        },
+        {
+          "id": "g7WlPZJ",
+          "name": "⚽ Monaco vs Paris FC | 01:00 02/11/2025",
+          "type": "single",
+          "display": "thumbnail-only",
+          "image": {
+            "padding": 1,
+            "background_color": "#ececec",
+            "display": "contain",
+            "url": "https://img-90p.4shares.live/mvb/20251102/bg_g7WlPZJ_1761501781525.webp",
+            "width": 760,
+            "height": 616
+          },
+          "enable_detail": false,
+          "sources": [],
+          "labels": [
+            {
+              "text": "👨‍💼 Tai Lung",
+              "position": "bottom-left",
+              "color": "#01912f",
+              "text_color": "#ffffff"
+            }
+          ],
+          "share": { "url": "https://vbtv.pro/match/g7WlPZJ" },
+          "remote_data": { "url": "https://vbtv.pro/match/g7WlPZJ" },
+          "org_metadata": {
+            "image": "https://img-90p.4shares.live/mvb/20251102/bg_g7WlPZJ_1761501781525.webp",
+            "title": "Monaco vs Paris FC | 01:00 02/11/2025",
+            "description": "Monaco vs Paris FC | 01:00 02/11/2025"
+          }
+        },
+        {
+          "id": "0MWUFFu",
+          "name": "⚽ Feyenoord vs Volendam | 02:00 02/11/2025",
+          "type": "single",
+          "display": "thumbnail-only",
+          "image": {
+            "padding": 1,
+            "background_color": "#ececec",
+            "display": "contain",
+            "url": "https://img-90p.4shares.live/mvb/20251102/bg_0MWUFFu_1761964021314.webp",
+            "width": 760,
+            "height": 616
+          },
+          "enable_detail": false,
+          "sources": [],
+          "labels": [
+            {
+              "text": "👨‍💼 Người Kiến",
+              "position": "bottom-left",
+              "color": "#01912f",
+              "text_color": "#ffffff"
+            }
+          ],
+          "share": { "url": "https://vbtv.pro/match/0MWUFFu" },
+          "remote_data": { "url": "https://vbtv.pro/match/0MWUFFu" },
+          "org_metadata": {
+            "image": "https://img-90p.4shares.live/mvb/20251102/bg_0MWUFFu_1761964021314.webp",
+            "title": "Feyenoord vs Volendam | 02:00 02/11/2025",
+            "description": "Feyenoord vs Volendam | 02:00 02/11/2025"
+          }
+        },
+        {
+          "id": "ZLXPu4w",
+          "name": "⚽ Darmstadt vs Arminia Bielefeld | 02:30 02/11/2025",
+          "type": "single",
+          "display": "thumbnail-only",
+          "image": {
+            "padding": 1,
+            "background_color": "#ececec",
+            "display": "contain",
+            "url": "https://img-90p.4shares.live/mvb/20251102/bg_ZLXPu4w_1761501826624.webp",
+            "width": 760,
+            "height": 616
+          },
+          "enable_detail": false,
+          "sources": [],
+          "labels": [
+            {
+              "text": "👨‍💼 Mèo Ú",
+              "position": "bottom-left",
+              "color": "#01912f",
+              "text_color": "#ffffff"
+            }
+          ],
+          "share": { "url": "https://vbtv.pro/match/ZLXPu4w" },
+          "remote_data": { "url": "https://vbtv.pro/match/ZLXPu4w" },
+          "org_metadata": {
+            "image": "https://img-90p.4shares.live/mvb/20251102/bg_ZLXPu4w_1761501826624.webp",
+            "title": "Darmstadt vs Arminia Bielefeld | 02:30 02/11/2025",
+            "description": "Darmstadt vs Arminia Bielefeld | 02:30 02/11/2025"
+          }
+        },
+        {
+          "id": "Oh3NwP9",
+          "name": "⚽ Cremonese vs Juventus | 02:45 02/11/2025",
+          "type": "single",
+          "display": "thumbnail-only",
+          "image": {
+            "padding": 1,
+            "background_color": "#ececec",
+            "display": "contain",
+            "url": "https://img-90p.4shares.live/mvb/20251102/bg_Oh3NwP9_1761964921231.webp",
+            "width": 760,
+            "height": 616
+          },
+          "enable_detail": false,
+          "sources": [],
+          "labels": [
+            {
+              "text": "👨‍💼 Phở Bò",
+              "position": "bottom-left",
+              "color": "#01912f",
+              "text_color": "#ffffff"
+            }
+          ],
+          "share": { "url": "https://vbtv.pro/match/Oh3NwP9" },
+          "remote_data": { "url": "https://vbtv.pro/match/Oh3NwP9" },
+          "org_metadata": {
+            "image": "https://img-90p.4shares.live/mvb/20251102/bg_Oh3NwP9_1761964921231.webp",
+            "title": "Cremonese vs Juventus | 02:45 02/11/2025",
+            "description": "Cremonese vs Juventus | 02:45 02/11/2025"
+          }
+        },
+        {
+          "id": "uEq2qPM",
+          "name": "⚽ Liverpool vs Aston Villa | 03:00 02/11/2025",
+          "type": "single",
+          "display": "thumbnail-only",
+          "image": {
+            "padding": 1,
+            "background_color": "#ececec",
+            "display": "contain",
+            "url": "https://img-90p.4shares.live/mvb/20251102/bg_uEq2qPM_1761965101299.webp",
+            "width": 760,
+            "height": 616
+          },
+          "enable_detail": true,
+          "sources": [],
+          "labels": [
+            {
+              "text": "👨‍💼 2 đầu cầu",
+              "position": "bottom-left",
+              "color": "#dd5916",
+              "text_color": "#ffffff"
+            }
+          ],
+          "share": { "url": "https://vbtv.pro/match/uEq2qPM" },
+          "remote_data": { "url": "https://vbtv.pro/match/uEq2qPM" },
+          "org_metadata": {
+            "image": "https://img-90p.4shares.live/mvb/20251102/bg_uEq2qPM_1761965101299.webp",
+            "title": "Liverpool vs Aston Villa | 03:00 02/11/2025",
+            "description": "Liverpool vs Aston Villa | 03:00 02/11/2025"
+          }
+        },
+        {
+          "id": "BWDAHix",
+          "name": "⚽ Real Madrid vs Valencia | 03:00 02/11/2025",
+          "type": "single",
+          "display": "thumbnail-only",
+          "image": {
+            "padding": 1,
+            "background_color": "#ececec",
+            "display": "contain",
+            "url": "https://img-90p.4shares.live/mvb/20251102/bg_BWDAHix_1761501826624.webp",
+            "width": 760,
+            "height": 616
+          },
+          "enable_detail": true,
+          "sources": [],
+          "labels": [
+            {
+              "text": "👨‍💼 2 đầu cầu",
+              "position": "bottom-left",
+              "color": "#dd5916",
+              "text_color": "#ffffff"
+            }
+          ],
+          "share": { "url": "https://vbtv.pro/match/BWDAHix" },
+          "remote_data": { "url": "https://vbtv.pro/match/BWDAHix" },
+          "org_metadata": {
+            "image": "https://img-90p.4shares.live/mvb/20251102/bg_BWDAHix_1761501826624.webp",
+            "title": "Real Madrid vs Valencia | 03:00 02/11/2025",
+            "description": "Real Madrid vs Valencia | 03:00 02/11/2025"
+          }
+        },
+        {
+          "id": "NI3B8w9",
+          "name": "⚽ AJ Auxerre vs Marseille | 03:05 02/11/2025",
+          "type": "single",
+          "display": "thumbnail-only",
+          "image": {
+            "padding": 1,
+            "background_color": "#ececec",
+            "display": "contain",
+            "url": "https://img-90p.4shares.live/mvb/20251102/bg_NI3B8w9_1761501826624.webp",
+            "width": 760,
+            "height": 616
+          },
+          "enable_detail": false,
+          "sources": [],
+          "labels": [
+            {
+              "text": "👨‍💼 Người Thỏ",
+              "position": "bottom-left",
+              "color": "#01912f",
+              "text_color": "#ffffff"
+            }
+          ],
+          "share": { "url": "https://vbtv.pro/match/NI3B8w9" },
+          "remote_data": { "url": "https://vbtv.pro/match/NI3B8w9" },
+          "org_metadata": {
+            "image": "https://img-90p.4shares.live/mvb/20251102/bg_NI3B8w9_1761501826624.webp",
+            "title": "AJ Auxerre vs Marseille | 03:05 02/11/2025",
+            "description": "AJ Auxerre vs Marseille | 03:05 02/11/2025"
+          }
+        },
+        {
+          "id": "uG7Lx2D",
+          "name": "⚽ Vitoria Guimaraes vs Benfica | 03:30 02/11/2025",
+          "type": "single",
+          "display": "thumbnail-only",
+          "image": {
+            "padding": 1,
+            "background_color": "#ececec",
+            "display": "contain",
+            "url": "https://img-90p.4shares.live/mvb/20251102/bg_uG7Lx2D_1761965281231.webp",
+            "width": 760,
+            "height": 616
+          },
+          "enable_detail": false,
+          "sources": [],
+          "labels": [
+            {
+              "text": "👨‍💼 Mỳ Tôm",
+              "position": "bottom-left",
+              "color": "#01912f",
+              "text_color": "#ffffff"
+            }
+          ],
+          "share": { "url": "https://vbtv.pro/match/uG7Lx2D" },
+          "remote_data": { "url": "https://vbtv.pro/match/uG7Lx2D" },
+          "org_metadata": {
+            "image": "https://img-90p.4shares.live/mvb/20251102/bg_uG7Lx2D_1761965281231.webp",
+            "title": "Vitoria Guimaraes vs Benfica | 03:30 02/11/2025",
+            "description": "Vitoria Guimaraes vs Benfica | 03:30 02/11/2025"
+          }
+        },
+        {
+          "id": "nt8EGUq",
+          "name": "⚽ Mirassol vs Botafogo RJ | 04:00 02/11/2025",
+          "type": "single",
+          "display": "thumbnail-only",
+          "image": {
+            "padding": 1,
+            "background_color": "#ececec",
+            "display": "contain",
+            "url": "https://img-90p.4shares.live/mvb/20251102/bg_nt8EGUq_1761965461174.webp",
+            "width": 760,
+            "height": 616
+          },
+          "enable_detail": false,
+          "sources": [],
+          "labels": [
+            {
+              "text": "👨‍💼 Người Kiến",
+              "position": "bottom-left",
+              "color": "#01912f",
+              "text_color": "#ffffff"
+            }
+          ],
+          "share": { "url": "https://vbtv.pro/match/nt8EGUq" },
+          "remote_data": { "url": "https://vbtv.pro/match/nt8EGUq" },
+          "org_metadata": {
+            "image": "https://img-90p.4shares.live/mvb/20251102/bg_nt8EGUq_1761965461174.webp",
+            "title": "Mirassol vs Botafogo RJ | 04:00 02/11/2025",
+            "description": "Mirassol vs Botafogo RJ | 04:00 02/11/2025"
+          }
+        },
+        {
+          "id": "vTXFO7Y",
+          "name": "⚽ Chicago Fire vs Philadelphia Union | 04:30 02/11/2025",
+          "type": "single",
+          "display": "thumbnail-only",
+          "image": {
+            "padding": 1,
+            "background_color": "#ececec",
+            "display": "contain",
+            "url": "https://img-90p.4shares.live/mvb/20251102/bg_vTXFO7Y_1761965461174.webp",
+            "width": 760,
+            "height": 616
+          },
+          "enable_detail": false,
+          "sources": [],
+          "labels": [
+            {
+              "text": "👨‍💼 Tai Lung",
+              "position": "bottom-left",
+              "color": "#01912f",
+              "text_color": "#ffffff"
+            }
+          ],
+          "share": { "url": "https://vbtv.pro/match/vTXFO7Y" },
+          "remote_data": { "url": "https://vbtv.pro/match/vTXFO7Y" },
+          "org_metadata": {
+            "image": "https://img-90p.4shares.live/mvb/20251102/bg_vTXFO7Y_1761965461174.webp",
+            "title": "Chicago Fire vs Philadelphia Union | 04:30 02/11/2025",
+            "description": "Chicago Fire vs Philadelphia Union | 04:30 02/11/2025"
+          }
+        },
+        {
+          "id": "HTyaQgS",
+          "name": "⚽ Zulte-Waregem vs Saint Gilloise | 22:00 01/11",
+          "type": "single",
+          "display": "thumbnail-only",
+          "image": {
+            "padding": 1,
+            "background_color": "#ececec",
+            "display": "contain",
+            "url": "https://img-90p.4shares.live/mvb/20251101/bg_HTyaQgS_1761415300304.webp",
+            "width": 760,
+            "height": 616
+          },
+          "enable_detail": false,
+          "sources": [],
+          "labels": [],
+          "share": { "url": "https://vbtv.pro/match/HTyaQgS" },
+          "remote_data": { "url": "https://vbtv.pro/match/HTyaQgS" },
+          "org_metadata": {
+            "image": "https://img-90p.4shares.live/mvb/20251101/bg_HTyaQgS_1761415300304.webp",
+            "title": "Zulte-Waregem vs Saint Gilloise | 22:00 01/11",
+            "description": "Zulte-Waregem vs Saint Gilloise | 22:00 01/11"
+          }
+        },
+        {
+          "id": "aUBUdha",
+          "name": "⚽ Birmingham City vs Portsmouth | 22:00 01/11",
+          "type": "single",
+          "display": "thumbnail-only",
+          "image": {
+            "padding": 1,
+            "background_color": "#ececec",
+            "display": "contain",
+            "url": "https://img-90p.4shares.live/mvb/20251101/bg_aUBUdha_1761415300304.webp",
+            "width": 760,
+            "height": 616
+          },
+          "enable_detail": false,
+          "sources": [],
+          "labels": [],
+          "share": { "url": "https://vbtv.pro/match/aUBUdha" },
+          "remote_data": { "url": "https://vbtv.pro/match/aUBUdha" },
+          "org_metadata": {
+            "image": "https://img-90p.4shares.live/mvb/20251101/bg_aUBUdha_1761415300304.webp",
+            "title": "Birmingham City vs Portsmouth | 22:00 01/11",
+            "description": "Birmingham City vs Portsmouth | 22:00 01/11"
+          }
+        },
+        {
+          "id": "QADuxfh",
+          "name": "⚽ Queens Park Rangers (QPR) vs Ipswich Town | 22:00 01/11",
+          "type": "single",
+          "display": "thumbnail-only",
+          "image": {
+            "padding": 1,
+            "background_color": "#ececec",
+            "display": "contain",
+            "url": "https://img-90p.4shares.live/mvb/20251101/bg_QADuxfh_1761446701861.webp",
+            "width": 760,
+            "height": 616
+          },
+          "enable_detail": false,
+          "sources": [],
+          "labels": [],
+          "share": { "url": "https://vbtv.pro/match/QADuxfh" },
+          "remote_data": { "url": "https://vbtv.pro/match/QADuxfh" },
+          "org_metadata": {
+            "image": "https://img-90p.4shares.live/mvb/20251101/bg_QADuxfh_1761446701861.webp",
+            "title": "Queens Park Rangers (QPR) vs Ipswich Town | 22:00 01/11",
+            "description": "Queens Park Rangers (QPR) vs Ipswich Town | 22:00 01/11"
+          }
+        }
+      ],
+      "display": "vertical",
+      "grid_number": 2,
+      "enable_detail": true,
+      "remote_data": { "url": "https://vbtv.pro/group/upcoming" }
+    },
+    {
+      "id": "tournaments",
+      "name": "🏆 Giải Đấu Hàng Đầu",
+      "display": "horizontal",
+      "grid_number": 2,
+      "groups": [
+        {
+          "id": "62ba9e82c32b5d3d48693685",
+          "name": "Thai League 1",
+          "display": "text-below",
+          "image": {
+            "url": "https://static.flashscore.com/res/image/data/8tssumkD-djaNvsxp.png",
+            "display": "contain",
+            "background_color": "#e3efe0",
+            "padding": 6,
+            "width": 120,
+            "height": 80
+          },
+          "label": {
+            "text": "● Live",
+            "position": "top-left",
+            "color": "#ff0000",
+            "text_color": "#ffffff"
+          },
+          "remote_data": {
+            "url": "https://vbtv.pro/tournament/62ba9e82c32b5d3d48693685"
+          }
+        },
+        {
+          "id": "62ba9e6ec32b5d3d48692ef5",
+          "name": "China Super League",
+          "display": "text-below",
+          "image": {
+            "url": "https://img.thesports.com/football/competition/c5c201512031b5950e58c1f8ca04b47e.png",
+            "display": "contain",
+            "background_color": "#e3efe0",
+            "padding": 6,
+            "width": 120,
+            "height": 80
+          },
+          "label": {
+            "text": "● Live",
+            "position": "top-left",
+            "color": "#ff0000",
+            "text_color": "#ffffff"
+          },
+          "remote_data": {
+            "url": "https://vbtv.pro/tournament/62ba9e6ec32b5d3d48692ef5"
+          }
+        },
+        {
+          "id": "62ba9e2ac32b5d3d486913c9",
+          "name": "Bundesliga 2",
+          "display": "text-below",
+          "image": {
+            "url": "https://img.thesports.com/football/competition/eab6e349cf5811408c0628a774724869.png",
+            "display": "contain",
+            "background_color": "#e3efe0",
+            "padding": 6,
+            "width": 120,
+            "height": 80
+          },
+          "label": {
+            "text": "● Live",
+            "position": "top-left",
+            "color": "#ff0000",
+            "text_color": "#ffffff"
+          },
+          "remote_data": {
+            "url": "https://vbtv.pro/tournament/62ba9e2ac32b5d3d486913c9"
+          }
+        },
+        {
+          "id": "62ba9ec5c32b5d3d48694cee",
+          "name": "Indonesian Liga 1",
+          "display": "text-below",
+          "image": {
+            "url": "https://img.thesports.com/football/competition/b1e228ad69b6a2c235047e0a13ceb391.png",
+            "display": "contain",
+            "background_color": "#e3efe0",
+            "padding": 6,
+            "width": 120,
+            "height": 80
+          },
+          "label": {
+            "text": "● Live",
+            "position": "top-left",
+            "color": "#ff0000",
+            "text_color": "#ffffff"
+          },
+          "remote_data": {
+            "url": "https://vbtv.pro/tournament/62ba9ec5c32b5d3d48694cee"
+          }
+        },
+        {
+          "id": "62ba9e23c32b5d3d48691117",
+          "name": "Women's Super League",
+          "display": "text-below",
+          "image": {
+            "url": "https://img.thesports.com/football/competition/06cac69d009fb39c1ed570e5f91effb5.png",
+            "display": "contain",
+            "background_color": "#e3efe0",
+            "padding": 6,
+            "width": 120,
+            "height": 80
+          },
+          "label": {
+            "text": "● Live",
+            "position": "top-left",
+            "color": "#ff0000",
+            "text_color": "#ffffff"
+          },
+          "remote_data": {
+            "url": "https://vbtv.pro/tournament/62ba9e23c32b5d3d48691117"
+          }
+        },
+        {
+          "id": "66b28d0f15a73caa30ad43ab",
+          "name": "AFC Challenge League",
+          "display": "text-below",
+          "image": {
+            "url": "https://img.thesports.com/football/competition/d09477b5ca8fcc88dc8d7d5249d08983.png",
+            "display": "contain",
+            "background_color": "#e3efe0",
+            "padding": 6,
+            "width": 120,
+            "height": 80
+          },
+          "label": {
+            "text": "● Live",
+            "position": "top-left",
+            "color": "#ff0000",
+            "text_color": "#ffffff"
+          },
+          "remote_data": {
+            "url": "https://vbtv.pro/tournament/66b28d0f15a73caa30ad43ab"
+          }
+        },
+        {
+          "id": "62ba9e86c32b5d3d4869384c",
+          "name": "V League",
+          "display": "text-below",
+          "image": {
+            "url": "https://upload.wikimedia.org/wikipedia/vi/thumb/4/4c/V.League_1_new_logo.svg/1200px-V.League_1_new_logo.svg.png",
+            "display": "contain",
+            "background_color": "#e3efe0",
+            "padding": 6,
+            "width": 120,
+            "height": 80
+          },
+          "label": {
+            "text": "● Live",
+            "position": "top-left",
+            "color": "#ff0000",
+            "text_color": "#ffffff"
+          },
+          "remote_data": {
+            "url": "https://vbtv.pro/tournament/62ba9e86c32b5d3d4869384c"
+          }
+        },
+        {
+          "id": "62ba9e21c32b5d3d4869106c",
+          "name": "Hạng nhất Anh",
+          "display": "text-below",
+          "image": {
+            "url": "https://img.thesports.com/football/competition/349caefc8ea220e4e840776502a67d90.png",
+            "display": "contain",
+            "background_color": "#e3efe0",
+            "padding": 6,
+            "width": 120,
+            "height": 80
+          },
+          "label": {
+            "text": "● Live",
+            "position": "top-left",
+            "color": "#ff0000",
+            "text_color": "#ffffff"
+          },
+          "remote_data": {
+            "url": "https://vbtv.pro/tournament/62ba9e21c32b5d3d4869106c"
+          }
+        },
+        {
+          "id": "62ba9e7dc32b5d3d48693487",
+          "name": "UAE First Division",
+          "display": "text-below",
+          "image": {
+            "url": "https://img.thesports.com/football/competition/030bd6457df88791272200a833dc8255.png",
+            "display": "contain",
+            "background_color": "#e3efe0",
+            "padding": 6,
+            "width": 120,
+            "height": 80
+          },
+          "label": {
+            "text": "● Live",
+            "position": "top-left",
+            "color": "#ff0000",
+            "text_color": "#ffffff"
+          },
+          "remote_data": {
+            "url": "https://vbtv.pro/tournament/62ba9e7dc32b5d3d48693487"
+          }
+        },
+        {
+          "id": "62ba9e28c32b5d3d4869131e",
+          "name": "La Liga",
+          "display": "text-below",
+          "image": {
+            "url": "https://img.thesports.com/football/competition/e6ee784bdd6af4694075206cd069387e.png",
+            "display": "contain",
+            "background_color": "#e3efe0",
+            "padding": 6,
+            "width": 120,
+            "height": 80
+          },
+          "label": {
+            "text": "● Live",
+            "position": "top-left",
+            "color": "#ff0000",
+            "text_color": "#ffffff"
+          },
+          "remote_data": {
+            "url": "https://vbtv.pro/tournament/62ba9e28c32b5d3d4869131e"
+          }
+        },
+        {
+          "id": "62ba9e2ac32b5d3d486913d9",
+          "name": "German 3.Liga",
+          "display": "text-below",
+          "image": {
+            "url": "https://img.thesports.com/football/competition/4275e652e6c64d896869dc9519f4e654.png",
+            "display": "contain",
+            "background_color": "#e3efe0",
+            "padding": 6,
+            "width": 120,
+            "height": 80
+          },
+          "label": {
+            "text": "● Live",
+            "position": "top-left",
+            "color": "#ff0000",
+            "text_color": "#ffffff"
+          },
+          "remote_data": {
+            "url": "https://vbtv.pro/tournament/62ba9e2ac32b5d3d486913d9"
+          }
+        },
+        {
+          "id": "62ba9e53c32b5d3d48692401",
+          "name": "Azerbaijan Premier Liqa",
+          "display": "text-below",
+          "image": {
+            "url": "https://img.thesports.com/football/competition/7ec5916b4a6a5a4616b8150944f88763.png",
+            "display": "contain",
+            "background_color": "#e3efe0",
+            "padding": 6,
+            "width": 120,
+            "height": 80
+          },
+          "label": {
+            "text": "● Live",
+            "position": "top-left",
+            "color": "#ff0000",
+            "text_color": "#ffffff"
+          },
+          "remote_data": {
+            "url": "https://vbtv.pro/tournament/62ba9e53c32b5d3d48692401"
+          }
+        },
+        {
+          "id": "62ba9e62c32b5d3d486929ec",
+          "name": "Uruguay Primera Division",
+          "display": "text-below",
+          "image": {
+            "url": "https://img.thesports.com/football/competition/57bb4f7957510c2da5fd076e75618f5f.png",
+            "display": "contain",
+            "background_color": "#e3efe0",
+            "padding": 6,
+            "width": 120,
+            "height": 80
+          },
+          "label": {
+            "text": "● Live",
+            "position": "top-left",
+            "color": "#ff0000",
+            "text_color": "#ffffff"
+          },
+          "remote_data": {
+            "url": "https://vbtv.pro/tournament/62ba9e62c32b5d3d486929ec"
+          }
+        },
+        {
+          "id": "62ba9e2cc32b5d3d4869149e",
+          "name": "Ligue 2",
+          "display": "text-below",
+          "image": {
+            "url": "https://img.thesports.com/football/competition/79b7bbc74fab92edf125a270bfe07c19.png",
+            "display": "contain",
+            "background_color": "#e3efe0",
+            "padding": 6,
+            "width": 120,
+            "height": 80
+          },
+          "label": {
+            "text": "● Live",
+            "position": "top-left",
+            "color": "#ff0000",
+            "text_color": "#ffffff"
+          },
+          "remote_data": {
+            "url": "https://vbtv.pro/tournament/62ba9e2cc32b5d3d4869149e"
+          }
+        },
+        {
+          "id": "62ba9e44c32b5d3d48691e00",
+          "name": "Belarus Premier League",
+          "display": "text-below",
+          "image": {
+            "url": "https://img.thesports.com/football/competition/24a57747bac38f002dd68b574b39d730.png",
+            "display": "contain",
+            "background_color": "#e3efe0",
+            "padding": 6,
+            "width": 120,
+            "height": 80
+          },
+          "label": {
+            "text": "● Live",
+            "position": "top-left",
+            "color": "#ff0000",
+            "text_color": "#ffffff"
+          },
+          "remote_data": {
+            "url": "https://vbtv.pro/tournament/62ba9e44c32b5d3d48691e00"
+          }
+        },
+        {
+          "id": "6830180472a3ab29c872c160",
+          "name": "Jiangsu City Football League",
+          "display": "text-below",
+          "image": {
+            "url": "https://img.thesports.com/football/competition/99dcb9cff8bc7fe1dac0c5d5d5d9b61c.png",
+            "display": "contain",
+            "background_color": "#e3efe0",
+            "padding": 6,
+            "width": 120,
+            "height": 80
+          },
+          "label": {
+            "text": "● Live",
+            "position": "top-left",
+            "color": "#ff0000",
+            "text_color": "#ffffff"
+          },
+          "remote_data": {
+            "url": "https://vbtv.pro/tournament/6830180472a3ab29c872c160"
+          }
+        },
+        {
+          "id": "62ba9e50c32b5d3d486922b7",
+          "name": "Moldova Divizia Nationala",
+          "display": "text-below",
+          "image": {
+            "url": "https://img.thesports.com/football/competition/1bcaa47c464c8cc9fd7f4bf870947193.png",
+            "display": "contain",
+            "background_color": "#e3efe0",
+            "padding": 6,
+            "width": 120,
+            "height": 80
+          },
+          "label": {
+            "text": "● Live",
+            "position": "top-left",
+            "color": "#ff0000",
+            "text_color": "#ffffff"
+          },
+          "remote_data": {
+            "url": "https://vbtv.pro/tournament/62ba9e50c32b5d3d486922b7"
+          }
+        },
+        {
+          "id": "62ba9e4ac32b5d3d48692062",
+          "name": "Bulgarian Second League",
+          "display": "text-below",
+          "image": {
+            "url": "https://img.thesports.com/football/competition/89f869f2ec7f8e424d5b0abadc7778e4.png",
+            "display": "contain",
+            "background_color": "#e3efe0",
+            "padding": 6,
+            "width": 120,
+            "height": 80
+          },
+          "label": null,
+          "remote_data": {
+            "url": "https://vbtv.pro/tournament/62ba9e4ac32b5d3d48692062"
+          }
+        },
+        {
+          "id": "62ba9e26c32b5d3d4869123a",
+          "name": "Serie A",
+          "display": "text-below",
+          "image": {
+            "url": "https://img.thesports.com/football/competition/e481bc102a38742e6abfafd2f8873ea9.png",
+            "display": "contain",
+            "background_color": "#e3efe0",
+            "padding": 6,
+            "width": 120,
+            "height": 80
+          },
+          "label": null,
+          "remote_data": {
+            "url": "https://vbtv.pro/tournament/62ba9e26c32b5d3d4869123a"
+          }
+        },
+        {
+          "id": "62ba9e2ac32b5d3d486913b4",
+          "name": "Bundesliga",
+          "display": "text-below",
+          "image": {
+            "url": "https://img.thesports.com/football/competition/0c6a25cd746e802296d9064b4504179d.png",
+            "display": "contain",
+            "background_color": "#e3efe0",
+            "padding": 6,
+            "width": 120,
+            "height": 80
+          },
+          "label": null,
+          "remote_data": {
+            "url": "https://vbtv.pro/tournament/62ba9e2ac32b5d3d486913b4"
+          }
+        },
+        {
+          "id": "62ba9e21c32b5d3d48691059",
+          "name": "Ngoại hạng Anh",
+          "display": "text-below",
+          "image": {
+            "url": "https://img.thesports.com/football/competition/d3cd84441d4de605d84a14521ef56920.png",
+            "display": "contain",
+            "background_color": "#e3efe0",
+            "padding": 6,
+            "width": 120,
+            "height": 80
+          },
+          "label": null,
+          "remote_data": {
+            "url": "https://vbtv.pro/tournament/62ba9e21c32b5d3d48691059"
+          }
+        },
+        {
+          "id": "62ba9e31c32b5d3d4869168a",
+          "name": "Belgium Pro League",
+          "display": "text-below",
+          "image": {
+            "url": "https://img.thesports.com/football/competition/3aca2fb8109f7a1074e18e63af13e58d.png",
+            "display": "contain",
+            "background_color": "#e3efe0",
+            "padding": 6,
+            "width": 120,
+            "height": 80
+          },
+          "label": null,
+          "remote_data": {
+            "url": "https://vbtv.pro/tournament/62ba9e31c32b5d3d4869168a"
+          }
+        },
+        {
+          "id": "62ba9e2ec32b5d3d4869158d",
+          "name": "Scottish Premiership",
+          "display": "text-below",
+          "image": {
+            "url": "https://img.thesports.com/football/competition/01773553ef47b46962ac8cd7cc6b802d.png",
+            "display": "contain",
+            "background_color": "#e3efe0",
+            "padding": 6,
+            "width": 120,
+            "height": 80
+          },
+          "label": null,
+          "remote_data": {
+            "url": "https://vbtv.pro/tournament/62ba9e2ec32b5d3d4869158d"
+          }
+        },
+        {
+          "id": "62ba9e4cc32b5d3d48692119",
+          "name": "Serbian Super liga",
+          "display": "text-below",
+          "image": {
+            "url": "https://img.thesports.com/football/competition/53c39d0e222d0707324dcf86dd20ca23.png",
+            "display": "contain",
+            "background_color": "#e3efe0",
+            "padding": 6,
+            "width": 120,
+            "height": 80
+          },
+          "label": null,
+          "remote_data": {
+            "url": "https://vbtv.pro/tournament/62ba9e4cc32b5d3d48692119"
+          }
+        },
+        {
+          "id": "62ba9e30c32b5d3d4869162b",
+          "name": "Vô địch quốc gia Hà Lan",
+          "display": "text-below",
+          "image": {
+            "url": "https://img.thesports.com/football/competition/280e7df640872c99064a56a3361450a9.png",
+            "display": "contain",
+            "background_color": "#e3efe0",
+            "padding": 6,
+            "width": 120,
+            "height": 80
+          },
+          "label": null,
+          "remote_data": {
+            "url": "https://vbtv.pro/tournament/62ba9e30c32b5d3d4869162b"
+          }
+        },
+        {
+          "id": "62ba9e40c32b5d3d48691c5a",
+          "name": "Romanian Liga I",
+          "display": "text-below",
+          "image": {
+            "url": "https://img.thesports.com/football/competition/baa0310d59a97af3f08bab0e35204cc7.png",
+            "display": "contain",
+            "background_color": "#e3efe0",
+            "padding": 6,
+            "width": 120,
+            "height": 80
+          },
+          "label": null,
+          "remote_data": {
+            "url": "https://vbtv.pro/tournament/62ba9e40c32b5d3d48691c5a"
+          }
+        },
+        {
+          "id": "62ba9e2cc32b5d3d4869148e",
+          "name": "Ligue 1",
+          "display": "text-below",
+          "image": {
+            "url": "https://img.thesports.com/football/competition/d1569394723b61d7aa6b0aee530945fe.png",
+            "display": "contain",
+            "background_color": "#e3efe0",
+            "padding": 6,
+            "width": 120,
+            "height": 80
+          },
+          "label": null,
+          "remote_data": {
+            "url": "https://vbtv.pro/tournament/62ba9e2cc32b5d3d4869148e"
+          }
+        },
+        {
+          "id": "62ba9e38c32b5d3d48691938",
+          "name": "Austrian Bundesliga",
+          "display": "text-below",
+          "image": {
+            "url": "https://img.thesports.com/football/competition/0267ddafe2140758cb495835ff65e61d.png",
+            "display": "contain",
+            "background_color": "#e3efe0",
+            "padding": 6,
+            "width": 120,
+            "height": 80
+          },
+          "label": null,
+          "remote_data": {
+            "url": "https://vbtv.pro/tournament/62ba9e38c32b5d3d48691938"
+          }
+        },
+        {
+          "id": "62ba9e47c32b5d3d48691f43",
+          "name": "Turkey Super League",
+          "display": "text-below",
+          "image": {
+            "url": "https://img.thesports.com/football/competition/732e87cac85fccf702f3ce0516c7d93f.png",
+            "display": "contain",
+            "background_color": "#e3efe0",
+            "padding": 6,
+            "width": 120,
+            "height": 80
+          },
+          "label": null,
+          "remote_data": {
+            "url": "https://vbtv.pro/tournament/62ba9e47c32b5d3d48691f43"
+          }
+        },
+        {
+          "id": "62ba9e3bc32b5d3d48691a6b",
+          "name": "Russian Premier League",
+          "display": "text-below",
+          "image": {
+            "url": "https://img.thesports.com/football/competition/bad575ed2b0e7e413cb4de4b6c5fefa8.png",
+            "display": "contain",
+            "background_color": "#e3efe0",
+            "padding": 6,
+            "width": 120,
+            "height": 80
+          },
+          "label": null,
+          "remote_data": {
+            "url": "https://vbtv.pro/tournament/62ba9e3bc32b5d3d48691a6b"
+          }
+        },
+        {
+          "id": "62ba9e7ac32b5d3d486933a8",
+          "name": "Saudi Professional League",
+          "display": "text-below",
+          "image": {
+            "url": "https://img.thesports.com/football/competition/640757d5859af4a883b1c4597e881951.png",
+            "display": "contain",
+            "background_color": "#e3efe0",
+            "padding": 6,
+            "width": 120,
+            "height": 80
+          },
+          "label": null,
+          "remote_data": {
+            "url": "https://vbtv.pro/tournament/62ba9e7ac32b5d3d486933a8"
+          }
+        },
+        {
+          "id": "62ba9e4ec32b5d3d48692224",
+          "name": "Bosnia Premier League",
+          "display": "text-below",
+          "image": {
+            "url": "https://img.thesports.com/football/competition/ad5a890a4cfddc49c056c3fd2153d7ad.png",
+            "display": "contain",
+            "background_color": "#e3efe0",
+            "padding": 6,
+            "width": 120,
+            "height": 80
+          },
+          "label": null,
+          "remote_data": {
+            "url": "https://vbtv.pro/tournament/62ba9e4ec32b5d3d48692224"
+          }
+        },
+        {
+          "id": "62ba9e2dc32b5d3d4869151e",
+          "name": "Vô địch Bồ Đào Nha",
+          "display": "text-below",
+          "image": {
+            "url": "https://img.thesports.com/football/competition/944fcefc160f78322ddcc68ec995040e.png",
+            "display": "contain",
+            "background_color": "#e3efe0",
+            "padding": 6,
+            "width": 120,
+            "height": 80
+          },
+          "label": null,
+          "remote_data": {
+            "url": "https://vbtv.pro/tournament/62ba9e2dc32b5d3d4869151e"
+          }
+        },
+        {
+          "id": "62ba9e5bc32b5d3d4869271e",
+          "name": "Brazilian Serie A",
+          "display": "text-below",
+          "image": {
+            "url": "https://img.thesports.com/football/competition/011bb5d54ac6c416ec2c56883169411b.png",
+            "display": "contain",
+            "background_color": "#e3efe0",
+            "padding": 6,
+            "width": 120,
+            "height": 80
+          },
+          "label": null,
+          "remote_data": {
+            "url": "https://vbtv.pro/tournament/62ba9e5bc32b5d3d4869271e"
+          }
+        },
+        {
+          "id": "62ba9e5fc32b5d3d486928c0",
+          "name": "Major League Soccer",
+          "display": "text-below",
+          "image": {
+            "url": "https://img.thesports.com/football/competition/d2fe5be131ad888084f50d6af533570c.png",
+            "display": "contain",
+            "background_color": "#e3efe0",
+            "padding": 6,
+            "width": 120,
+            "height": 80
+          },
+          "label": null,
+          "remote_data": {
+            "url": "https://vbtv.pro/tournament/62ba9e5fc32b5d3d486928c0"
+          }
+        },
+        {
+          "id": "62ba9e4bc32b5d3d486920d8",
+          "name": "Cyprus First Division",
+          "display": "text-below",
+          "image": {
+            "url": "https://img.thesports.com/football/competition/b26998c04db8eaebfba34484aa08b10b.png",
+            "display": "contain",
+            "background_color": "#e3efe0",
+            "padding": 6,
+            "width": 120,
+            "height": 80
+          },
+          "label": null,
+          "remote_data": {
+            "url": "https://vbtv.pro/tournament/62ba9e4bc32b5d3d486920d8"
+          }
+        },
+        {
+          "id": "62ba9e3fc32b5d3d48691c2b",
+          "name": "Greek Super League",
+          "display": "text-below",
+          "image": {
+            "url": "https://img.thesports.com/football/competition/37a57bd4441b06ee2f59c99f4a96fbf5.png",
+            "display": "contain",
+            "background_color": "#e3efe0",
+            "padding": 6,
+            "width": 120,
+            "height": 80
+          },
+          "label": null,
+          "remote_data": {
+            "url": "https://vbtv.pro/tournament/62ba9e3fc32b5d3d48691c2b"
+          }
+        },
+        {
+          "id": "62ba9e62c32b5d3d48692a14",
+          "name": "Colombia Primera A",
+          "display": "text-below",
+          "image": {
+            "url": "https://img.thesports.com/football/competition/a43b934409a4d2475b0e5f69d1b2ec16.png",
+            "display": "contain",
+            "background_color": "#e3efe0",
+            "padding": 6,
+            "width": 120,
+            "height": 80
+          },
+          "label": null,
+          "remote_data": {
+            "url": "https://vbtv.pro/tournament/62ba9e62c32b5d3d48692a14"
+          }
+        },
+        {
+          "id": "62ba9e29c32b5d3d4869132f",
+          "name": "Spanish Segunda Division",
+          "display": "text-below",
+          "image": {
+            "url": "https://img.thesports.com/football/competition/2f29d65e29a639f22429a6d8241895af.png",
+            "display": "contain",
+            "background_color": "#e3efe0",
+            "padding": 6,
+            "width": 120,
+            "height": 80
+          },
+          "label": null,
+          "remote_data": {
+            "url": "https://vbtv.pro/tournament/62ba9e29c32b5d3d4869132f"
+          }
+        },
+        {
+          "id": "62ba9e1dc32b5d3d48690eba",
+          "name": "Euro U17 Women",
+          "display": "text-below",
+          "image": {
+            "url": "https://img.thesports.com/football/competition/85422afb467e9456013a2a51d4dff702.jpg",
+            "display": "contain",
+            "background_color": "#e3efe0",
+            "padding": 6,
+            "width": 120,
+            "height": 80
+          },
+          "label": null,
+          "remote_data": {
+            "url": "https://vbtv.pro/tournament/62ba9e1dc32b5d3d48690eba"
+          }
+        },
+        {
+          "id": "62ba9e3dc32b5d3d48691b5b",
+          "name": "Ukrainian Premier League",
+          "display": "text-below",
+          "image": {
+            "url": "https://img.thesports.com/football/competition/d3934b6c112331b44aed3e1c14badcaa.png",
+            "display": "contain",
+            "background_color": "#e3efe0",
+            "padding": 6,
+            "width": 120,
+            "height": 80
+          },
+          "label": null,
+          "remote_data": {
+            "url": "https://vbtv.pro/tournament/62ba9e3dc32b5d3d48691b5b"
+          }
+        },
+        {
+          "id": "62ba9e4dc32b5d3d486921c3",
+          "name": "Albanian Super league",
+          "display": "text-below",
+          "image": {
+            "url": "https://img.thesports.com/football/competition/7b5e6c218e9ff318e2609c5d3d002798.png",
+            "display": "contain",
+            "background_color": "#e3efe0",
+            "padding": 6,
+            "width": 120,
+            "height": 80
+          },
+          "label": null,
+          "remote_data": {
+            "url": "https://vbtv.pro/tournament/62ba9e4dc32b5d3d486921c3"
+          }
+        },
+        {
+          "id": "62ba9e2bc32b5d3d4869141b",
+          "name": "German Frauen Bundesliga",
+          "display": "text-below",
+          "image": {
+            "url": "https://static.flashscore.com/res/image/data/YalXSJSp-8YlkcJdn.png",
+            "display": "contain",
+            "background_color": "#e3efe0",
+            "padding": 6,
+            "width": 120,
+            "height": 80
+          },
+          "label": null,
+          "remote_data": {
+            "url": "https://vbtv.pro/tournament/62ba9e2bc32b5d3d4869141b"
+          }
+        },
+        {
+          "id": "62ba9e34c32b5d3d486917c9",
+          "name": "Finland Veikkausliiga",
+          "display": "text-below",
+          "image": {
+            "url": "https://img.thesports.com/football/competition/5b0707a4e3e7980c85d1fc7de5d22d94.png",
+            "display": "contain",
+            "background_color": "#e3efe0",
+            "padding": 6,
+            "width": 120,
+            "height": 80
+          },
+          "label": null,
+          "remote_data": {
+            "url": "https://vbtv.pro/tournament/62ba9e34c32b5d3d486917c9"
+          }
+        },
+        {
+          "id": "62ba9e2ec32b5d3d4869152d",
+          "name": "Liga Portugal 2",
+          "display": "text-below",
+          "image": {
+            "url": "https://img.thesports.com/football/competition/a725e20ce8fe99d067b01c91abd88e43.png",
+            "display": "contain",
+            "background_color": "#e3efe0",
+            "padding": 6,
+            "width": 120,
+            "height": 80
+          },
+          "label": null,
+          "remote_data": {
+            "url": "https://vbtv.pro/tournament/62ba9e2ec32b5d3d4869152d"
+          }
+        },
+        {
+          "id": "666d6b4fdc387fd9f7c34123",
+          "name": "AFC Champions League Elite",
+          "display": "text-below",
+          "image": {
+            "url": "https://img.thesports.com/football/competition/bbe73e02dfd0737b98d16465ae014d9e.png",
+            "display": "contain",
+            "background_color": "#e3efe0",
+            "padding": 6,
+            "width": 120,
+            "height": 80
+          },
+          "label": null,
+          "remote_data": {
+            "url": "https://vbtv.pro/tournament/666d6b4fdc387fd9f7c34123"
+          }
+        },
+        {
+          "id": "62ba9e24c32b5d3d48691160",
+          "name": "U21 Premier League",
+          "display": "text-below",
+          "image": {
+            "url": "https://img.thesports.com/football/competition/c616f80b214bcf23743a7d604184e010.png",
+            "display": "contain",
+            "background_color": "#e3efe0",
+            "padding": 6,
+            "width": 120,
+            "height": 80
+          },
+          "label": null,
+          "remote_data": {
+            "url": "https://vbtv.pro/tournament/62ba9e24c32b5d3d48691160"
+          }
+        },
+        {
+          "id": "62ba9e8dc32b5d3d48693af2",
+          "name": "Egypt Premier League",
+          "display": "text-below",
+          "image": {
+            "url": "https://img.thesports.com/football/competition/29c119307c73d2b4bec81b0e7dbf9cb1.png",
+            "display": "contain",
+            "background_color": "#e3efe0",
+            "padding": 6,
+            "width": 120,
+            "height": 80
+          },
+          "label": null,
+          "remote_data": {
+            "url": "https://vbtv.pro/tournament/62ba9e8dc32b5d3d48693af2"
+          }
+        },
+        {
+          "id": "62ba9e40c32b5d3d48691c6b",
+          "name": "Romanian Liga II",
+          "display": "text-below",
+          "image": {
+            "url": "https://static.flashscore.com/res/image/data/8SD0B9Tp-tbHBGXe1.png",
+            "display": "contain",
+            "background_color": "#e3efe0",
+            "padding": 6,
+            "width": 120,
+            "height": 80
+          },
+          "label": null,
+          "remote_data": {
+            "url": "https://vbtv.pro/tournament/62ba9e40c32b5d3d48691c6b"
+          }
+        },
+        {
+          "id": "66b0a98a15a73caa30418a16",
+          "name": "AFC Champions League 2",
+          "display": "text-below",
+          "image": {
+            "url": "https://img.thesports.com/football/competition/9a22d840df32761c127c5cd106203ccf.png",
+            "display": "contain",
+            "background_color": "#e3efe0",
+            "padding": 6,
+            "width": 120,
+            "height": 80
+          },
+          "label": null,
+          "remote_data": {
+            "url": "https://vbtv.pro/tournament/66b0a98a15a73caa30418a16"
+          }
+        },
+        {
+          "id": "62ba9e1bc32b5d3d48690dc4",
+          "name": "UEFA Champions League",
+          "display": "text-below",
+          "image": {
+            "url": "https://img.thesports.com/football/competition/ac05535bde17129cb598311242b3afba.png",
+            "display": "contain",
+            "background_color": "#e3efe0",
+            "padding": 6,
+            "width": 120,
+            "height": 80
+          },
+          "label": null,
+          "remote_data": {
+            "url": "https://vbtv.pro/tournament/62ba9e1bc32b5d3d48690dc4"
+          }
+        },
+        {
+          "id": "62ba9e22c32b5d3d4869107c",
+          "name": "English Football League One",
+          "display": "text-below",
+          "image": {
+            "url": "https://img.thesports.com/football/competition/89d1cc40d46c553cb311b8220bfa3d5d.png",
+            "display": "contain",
+            "background_color": "#e3efe0",
+            "padding": 6,
+            "width": 120,
+            "height": 80
+          },
+          "label": null,
+          "remote_data": {
+            "url": "https://vbtv.pro/tournament/62ba9e22c32b5d3d4869107c"
+          }
+        },
+        {
+          "id": "62ba9e62c32b5d3d486929c7",
+          "name": "Peru - Primera Division",
+          "display": "text-below",
+          "image": {
+            "url": "https://img.thesports.com/football/competition/c34077b7ac3592e339bd375e72fe441b.png",
+            "display": "contain",
+            "background_color": "#e3efe0",
+            "padding": 6,
+            "width": 120,
+            "height": 80
+          },
+          "label": null,
+          "remote_data": {
+            "url": "https://vbtv.pro/tournament/62ba9e62c32b5d3d486929c7"
+          }
+        },
+        {
+          "id": "62ba9e1bc32b5d3d48690dda",
+          "name": "Europa League",
+          "display": "text-below",
+          "image": {
+            "url": "https://img.thesports.com/football/competition/1792ba5a12171fedc6d543bdf173f37c.png",
+            "display": "contain",
+            "background_color": "#e3efe0",
+            "padding": 6,
+            "width": 120,
+            "height": 80
+          },
+          "label": null,
+          "remote_data": {
+            "url": "https://vbtv.pro/tournament/62ba9e1bc32b5d3d48690dda"
+          }
+        }
+      ],
+      "enable_detail": false
+    },
+    {
+      "id": "replay",
+      "name": "⭐ Xem lại trận đấu",
+      "image": null,
+      "channels": [
+        {
+          "id": "fullmatch-wolves-vs-chelsea-30102025-carabao-cup",
+          "name": "Fullmatch Wolves vs Chelsea | 30.10.2025 | Carabao Cup",
+          "image": {
+            "type": "cover",
+            "url": "xemlai/20251030/bg_68d50e4f65fac74e4a452d19_1761834613933.jpg",
+            "height": 634,
+            "width": 910
+          },
+          "type": "single",
+          "display": "text-below",
+          "sources": [],
+          "share": { "url": "https://vbtv.pro/news/detail/xmETPoH" },
+          "remote_data": { "url": "https://vbtv.pro/news/detail/xmETPoH" }
+        },
+        {
+          "id": "fullmatch-bayern-munich-vs-koln-blv-nguoi-tho-301025",
+          "name": "Fullmatch Bayern Munich vs Koln | BLV Người Thỏ | 30.10.25",
+          "image": {
+            "type": "cover",
+            "url": "https://g7w1r.4shares.live/news/bayern301025.jpg",
+            "height": 634,
+            "width": 910
+          },
+          "type": "single",
+          "display": "text-below",
+          "sources": [],
+          "share": { "url": "https://vbtv.pro/news/detail/gSpjrrW" },
+          "remote_data": { "url": "https://vbtv.pro/news/detail/gSpjrrW" }
+        },
+        {
+          "id": "fullmatch-newcastle-united-vs-tottenham-blv-nguoi-nen-301025",
+          "name": "Fullmatch Newcastle United vs Tottenham | BLV Người Nện | 30.10.25",
+          "image": {
+            "type": "cover",
+            "url": "https://g7w1r.4shares.live/news/tot301025.jpg",
+            "height": 634,
+            "width": 910
+          },
+          "type": "single",
+          "display": "text-below",
+          "sources": [],
+          "share": { "url": "https://vbtv.pro/news/detail/mtcwF9Q" },
+          "remote_data": { "url": "https://vbtv.pro/news/detail/mtcwF9Q" }
+        },
+        {
+          "id": "fullmatch-liverpool-vs-crystal-palace-blv-nguoi-soi-301025",
+          "name": "Fullmatch  Liverpool vs Crystal Palace | BLV Người Sói | 30.10.25",
+          "image": {
+            "type": "cover",
+            "url": "https://g7w1r.4shares.live/news/soi3010.jpg",
+            "height": 634,
+            "width": 910
+          },
+          "type": "single",
+          "display": "text-below",
+          "sources": [],
+          "share": { "url": "https://vbtv.pro/news/detail/b6PEuHG" },
+          "remote_data": { "url": "https://vbtv.pro/news/detail/b6PEuHG" }
+        },
+        {
+          "id": "fullmatch-swansea-city-vs-man-city-blv-old-man-301025",
+          "name": "Fullmatch Swansea City vs Man City | BLV Old Man | 30.10.25",
+          "image": {
+            "type": "cover",
+            "url": "https://g7w1r.4shares.live/news/old3010.jpg",
+            "height": 634,
+            "width": 910
+          },
+          "type": "single",
+          "display": "text-below",
+          "sources": [],
+          "share": { "url": "https://vbtv.pro/news/detail/Hm3n3fh" },
+          "remote_data": { "url": "https://vbtv.pro/news/detail/Hm3n3fh" }
+        },
+        {
+          "id": "fullmatch-arsenal-vs-brighton-blv-nguoi-con-301025",
+          "name": "Fullmatch Arsenal vs Brighton | BLV Người Cồn | 30.10.25",
+          "image": {
+            "type": "cover",
+            "url": "https://g7w1r.4shares.live/news/con3010.jpg",
+            "height": 634,
+            "width": 910
+          },
+          "type": "single",
+          "display": "text-below",
+          "sources": [],
+          "share": { "url": "https://vbtv.pro/news/detail/mjrmdef" },
+          "remote_data": { "url": "https://vbtv.pro/news/detail/mjrmdef" }
+        },
+        {
+          "id": "fullmatch-brentford-vs-grimsby-town-blv-nguoi-tho-291025",
+          "name": "Fullmatch Brentford vs Grimsby Town | BLV Người Thỏ | 29.10.25",
+          "image": {
+            "type": "cover",
+            "url": "https://g7w1r.4shares.live/news/brent291025.jpg",
+            "height": 634,
+            "width": 910
+          },
+          "type": "single",
+          "display": "text-below",
+          "sources": [],
+          "share": { "url": "https://vbtv.pro/news/detail/vfDV0wJ" },
+          "remote_data": { "url": "https://vbtv.pro/news/detail/vfDV0wJ" }
+        },
+        {
+          "id": "fullmatch-fullham-vs-wycombe-w-blv-nguoi-soi-291025",
+          "name": "Fullmatch Fullham vs Wycombe W. | BLV Người Sói | 29.10.25",
+          "image": {
+            "type": "cover",
+            "url": "https://g7w1r.4shares.live/news/full291025.jpg",
+            "height": 634,
+            "width": 910
+          },
+          "type": "single",
+          "display": "text-below",
+          "sources": [],
+          "share": { "url": "https://vbtv.pro/news/detail/IHgUZJp" },
+          "remote_data": { "url": "https://vbtv.pro/news/detail/IHgUZJp" }
+        },
+        {
+          "id": "fullmatch-al-nassr-vs-al-ittihad-blv-nguoi-kien-291025",
+          "name": "Fullmatch Al Nassr vs Al Ittihad | BLV Người Kiến | 29.10.25",
+          "image": {
+            "type": "cover",
+            "url": "https://g7w1r.4shares.live/news/kien2910.jpg",
+            "height": 634,
+            "width": 910
+          },
+          "type": "single",
+          "display": "text-below",
+          "sources": [],
+          "share": { "url": "https://vbtv.pro/news/detail/073mEzn" },
+          "remote_data": { "url": "https://vbtv.pro/news/detail/073mEzn" }
+        },
+        {
+          "id": "fullmatch-real-betis-vs-atletico-madrid-blv-nguoi-con-281025",
+          "name": "Fullmatch Real Betis vs Atletico Madrid | BLV Người Cồn | 28.10.25",
+          "image": {
+            "type": "cover",
+            "url": "https://g7w1r.4shares.live/news/betis281025.jpg",
+            "height": 634,
+            "width": 910
+          },
+          "type": "single",
+          "display": "text-below",
+          "sources": [],
+          "share": { "url": "https://vbtv.pro/news/detail/ElPvIB7" },
+          "remote_data": { "url": "https://vbtv.pro/news/detail/ElPvIB7" }
+        },
+        {
+          "id": "fullmatch-everton-vs-tottenham-blv-nguoi-nen-261025",
+          "name": "Fullmatch Everton vs Tottenham | BLV Người Nện | 26.10.25",
+          "image": {
+            "type": "cover",
+            "url": "https://g7w1r.4shares.live/news/ever261025.jpg",
+            "height": 634,
+            "width": 910
+          },
+          "type": "single",
+          "display": "text-below",
+          "sources": [],
+          "share": { "url": "https://vbtv.pro/news/detail/TJmtRs7" },
+          "remote_data": { "url": "https://vbtv.pro/news/detail/TJmtRs7" }
+        },
+        {
+          "id": "fullmatch-real-madrid-vs-barcelona-blv-dai-duong-vs-thanh-tung-271025",
+          "name": "Fullmatch Real Madrid vs Barcelona | BLV Đại Dương vs Thanh Tùng  | 27.10.25",
+          "image": {
+            "type": "cover",
+            "url": "https://g7w1r.4shares.live/news/cap261025.jpg",
+            "height": 634,
+            "width": 910
+          },
+          "type": "single",
+          "display": "text-below",
+          "sources": [],
+          "share": { "url": "https://vbtv.pro/news/detail/PVPQNKo" },
+          "remote_data": { "url": "https://vbtv.pro/news/detail/PVPQNKo" }
+        }
+      ],
+      "display": "horizontal",
+      "grid_number": 1,
+      "enable_detail": true,
+      "remote_data": { "url": "https://vbtv.pro/replay" }
+    },
+    {
+      "id": "highlight",
+      "name": "✨ Highlight Trận đấu",
+      "image": null,
+      "channels": [
+        {
+          "id": "highlights-newcastle-united-vs-tottenham-hotspur-30102025-carabao-cup",
+          "name": "Highlights Newcastle United vs Tottenham Hotspur | 30.10.2025 | Carabao Cup",
+          "image": {
+            "type": "cover",
+            "url": "https://img-90p.4shares.live/xemlai/20251030/bg_68d50e4f65fac74e4a452d0d_1761811490804.jpg",
+            "height": 634,
+            "width": 910
+          },
+          "type": "single",
+          "display": "text-below",
+          "sources": [],
+          "share": { "url": "https://vbtv.pro/news/detail/gDRatV3" },
+          "remote_data": { "url": "https://vbtv.pro/news/detail/gDRatV3" }
+        },
+        {
+          "id": "highlights-bayern-munich-vs-koln-blv-nguoi-tho-301025",
+          "name": "Highlights Bayern Munich vs Koln | BLV Người Thỏ | 30.10.25",
+          "image": {
+            "type": "cover",
+            "url": "https://g7w1r.4shares.live/news/bayern301025.jpg",
+            "height": 634,
+            "width": 910
+          },
+          "type": "single",
+          "display": "text-below",
+          "sources": [],
+          "share": { "url": "https://vbtv.pro/news/detail/OTaqxlH" },
+          "remote_data": { "url": "https://vbtv.pro/news/detail/OTaqxlH" }
+        },
+        {
+          "id": "highlights-chelsea-vs-wolves-blv-trau-gac-bep-301025",
+          "name": "Highlights Chelsea vs Wolves | BLV Trâu Gác Bếp | 30.10.25",
+          "image": {
+            "type": "cover",
+            "url": "https://g7w1r.4shares.live/news/chel301025.jpg",
+            "height": 634,
+            "width": 910
+          },
+          "type": "single",
+          "display": "text-below",
+          "sources": [],
+          "share": { "url": "https://vbtv.pro/news/detail/rQ7woD3" },
+          "remote_data": { "url": "https://vbtv.pro/news/detail/rQ7woD3" }
+        },
+        {
+          "id": "highlights-highlights-swansea-city-vs-man-city-blv-old-man-301025",
+          "name": "Highlights Swansea City vs Man City | BLV Old Man | 30.10.25",
+          "image": {
+            "type": "cover",
+            "url": "https://g7w1r.4shares.live/news/old3010.jpg",
+            "height": 634,
+            "width": 910
+          },
+          "type": "single",
+          "display": "text-below",
+          "sources": [],
+          "share": { "url": "https://vbtv.pro/news/detail/l7RNzu6" },
+          "remote_data": { "url": "https://vbtv.pro/news/detail/l7RNzu6" }
+        },
+        {
+          "id": "highlights-arsenal-vs-brighton-blv-nguoi-con-301025",
+          "name": "Highlights Arsenal vs Brighton | BLV Người Cồn | 30.10.25",
+          "image": {
+            "type": "cover",
+            "url": "https://g7w1r.4shares.live/news/con3010.jpg",
+            "height": 634,
+            "width": 910
+          },
+          "type": "single",
+          "display": "text-below",
+          "sources": [],
+          "share": { "url": "https://vbtv.pro/news/detail/KIPE9Da" },
+          "remote_data": { "url": "https://vbtv.pro/news/detail/KIPE9Da" }
+        },
+        {
+          "id": "highlights-liverpool-vs-crystal-palace-blv-nguoi-soi-301025",
+          "name": "Highlights Liverpool vs Crystal Palace | BLV Người Sói | 30.10.25",
+          "image": {
+            "type": "cover",
+            "url": "https://g7w1r.4shares.live/news/soi3010.jpg",
+            "height": 634,
+            "width": 910
+          },
+          "type": "single",
+          "display": "text-below",
+          "sources": [],
+          "share": { "url": "https://vbtv.pro/news/detail/kElKUZ8" },
+          "remote_data": { "url": "https://vbtv.pro/news/detail/kElKUZ8" }
+        },
+        {
+          "id": "highlights-fullham-vs-wycombe-w-blv-nguoi-soi-291025",
+          "name": "Highlights Fullham vs Wycombe W. | BLV Người Sói | 29.10.25",
+          "image": {
+            "type": "cover",
+            "url": "https://g7w1r.4shares.live/news/full291025.jpg",
+            "height": 634,
+            "width": 910
+          },
+          "type": "single",
+          "display": "text-below",
+          "sources": [],
+          "share": { "url": "https://vbtv.pro/news/detail/1kgEW75" },
+          "remote_data": { "url": "https://vbtv.pro/news/detail/1kgEW75" }
+        },
+        {
+          "id": "highlights-brentford-vs-grimsby-town-blv-nguoi-tho-291025",
+          "name": "Highlights Brentford vs Grimsby Town | BLV Người Thỏ | 29.10.25",
+          "image": {
+            "type": "cover",
+            "url": "https://g7w1r.4shares.live/news/brent291025.jpg",
+            "height": 634,
+            "width": 910
+          },
+          "type": "single",
+          "display": "text-below",
+          "sources": [],
+          "share": { "url": "https://vbtv.pro/news/detail/lDFdcPo" },
+          "remote_data": { "url": "https://vbtv.pro/news/detail/lDFdcPo" }
+        },
+        {
+          "id": "highlights-lecce-vs-napoli-blv-nguoi-soi-291025",
+          "name": "Highlights  Lecce vs Napoli | BLV Người Sói | 29.10.25",
+          "image": {
+            "type": "cover",
+            "url": "https://g7w1r.4shares.live/news/soi2910.jpg",
+            "height": 634,
+            "width": 910
+          },
+          "type": "single",
+          "display": "text-below",
+          "sources": [],
+          "share": { "url": "https://vbtv.pro/news/detail/nIcCaVm" },
+          "remote_data": { "url": "https://vbtv.pro/news/detail/nIcCaVm" }
+        },
+        {
+          "id": "highlights-frankfurt-vs-dortmund-blv-banh-cuon-291025",
+          "name": "Highlights Frankfurt vs Dortmund | BLV Bánh Cuốn | 29.10.25",
+          "image": {
+            "type": "cover",
+            "url": "https://g7w1r.4shares.live/news/cuon2910.jpg",
+            "height": 634,
+            "width": 910
+          },
+          "type": "single",
+          "display": "text-below",
+          "sources": [],
+          "share": { "url": "https://vbtv.pro/news/detail/9hgDDWU" },
+          "remote_data": { "url": "https://vbtv.pro/news/detail/9hgDDWU" }
+        },
+        {
+          "id": "highlights-al-nassr-vs-al-ittihad-blv-nguoi-kien-291025",
+          "name": "Highlights  Al Nassr vs Al Ittihad | BLV Người Kiến | 29.10.25",
+          "image": {
+            "type": "cover",
+            "url": "https://g7w1r.4shares.live/news/kien2910.jpg",
+            "height": 634,
+            "width": 910
+          },
+          "type": "single",
+          "display": "text-below",
+          "sources": [],
+          "share": { "url": "https://vbtv.pro/news/detail/GZD5Rvx" },
+          "remote_data": { "url": "https://vbtv.pro/news/detail/GZD5Rvx" }
+        },
+        {
+          "id": "highlights-real-betis-vs-atletico-madrid-blv-nguoi-con-281025",
+          "name": "Highlights Real Betis vs Atletico Madrid | BLV Người Cồn | 28.10.25",
+          "image": {
+            "type": "cover",
+            "url": "https://g7w1r.4shares.live/news/betis281025.jpg",
+            "height": 634,
+            "width": 910
+          },
+          "type": "single",
+          "display": "text-below",
+          "sources": [],
+          "share": { "url": "https://vbtv.pro/news/detail/BJtOAQh" },
+          "remote_data": { "url": "https://vbtv.pro/news/detail/BJtOAQh" }
+        }
+      ],
+      "display": "horizontal",
+      "grid_number": 1,
+      "enable_detail": true,
+      "remote_data": { "url": "https://vbtv.pro/highlight" }
+    },
+    {
+      "id": "related",
+      "name": "⚡ Nội dung hấp dẫn - Giải trí không giới hạn! ⚡",
+      "display": "horizontal",
+      "grid_number": 1,
+      "groups": [
+        {
+          "id": "otruyen",
+          "name": "Ổ Truyện",
+          "display": "text-below",
+          "image": {
+            "url": "https://otruyen-iptv.khotruyen.link/logo.png",
+            "type": "cover",
+            "width": 100,
+            "height": 100
+          },
+          "remote_data": {
+            "url": "monplayer://monplayer.org?link=https%3A%2F%2Fotruyen-iptv.khotruyen.link&type=provider",
+            "external": true
+          }
+        },
+        {
+          "id": "kkphim",
+          "name": "Kkphim",
+          "display": "text-below",
+          "image": {
+            "url": "https://kk-pvd.moviedb.dev/logo.png",
+            "type": "cover",
+            "width": 100,
+            "height": 100
+          },
+          "remote_data": {
+            "url": "monplayer://monplayer.org?link=https%3A%2F%2Fkk-pvd.moviedb.dev&type=provider",
+            "external": true
+          }
+        },
+        {
+          "id": "animehay",
+          "name": "Animehay",
+          "display": "text-below",
+          "image": {
+            "url": "https://iptv.animehay.dev/logo.png",
+            "type": "cover",
+            "width": 100,
+            "height": 100
+          },
+          "remote_data": {
+            "url": "monplayer://monplayer.org?link=https%3A%2F%2Fiptv.animehay.dev&type=provider",
+            "external": true
+          }
+        },
+        {
+          "id": "truyenhinh",
+          "name": "FPT",
+          "display": "text-below",
+          "image": {
+            "url": "https://iptv.nhadai.org/logo.png",
+            "type": "cover",
+            "width": 100,
+            "height": 100
+          },
+          "remote_data": {
+            "url": "monplayer://monplayer.org?link=https%3A%2F%2Fiptv.nhadai.org%2Fv1&type=provider",
+            "external": true
+          }
+        },
+        {
+          "id": "anime47",
+          "name": "Anime47",
+          "display": "text-below",
+          "image": {
+            "url": "https://iptv.anime47.net/logo.png",
+            "type": "cover",
+            "width": 100,
+            "height": 100
+          },
+          "remote_data": {
+            "url": "monplayer://monplayer.org?link=https%3A%2F%2Fiptv.anime47.net&type=provider",
+            "external": true
+          }
+        },
+        {
+          "id": "vtvgo",
+          "name": "VTVGO",
+          "display": "text-below",
+          "image": {
+            "url": "https://web-cache-aws.vtvdigital.vn/assets/images/logo-app.png",
+            "type": "cover",
+            "width": 100,
+            "height": 100
+          },
+          "remote_data": {
+            "url": "monplayer://monplayer.org?link=https%3A%2F%2Fvtvgo.4share.me%2Fv1&type=provider",
+            "external": true
+          }
+        },
+        {
+          "id": "hangtruyen",
+          "name": "Hang Truyện",
+          "display": "text-below",
+          "image": {
+            "url": "https://iptv.hangtruyen.top/images/hangtruyen.png",
+            "type": "cover",
+            "width": 100,
+            "height": 100
+          },
+          "remote_data": {
+            "url": "monplayer://monplayer.org?link=https%3A%2F%2Fiptv.hangtruyen.top&type=provider",
+            "external": true
+          }
+        },
+        {
+          "id": "ophim",
+          "name": "Ophim",
+          "display": "text-below",
+          "image": {
+            "url": "https://op-pvd.moviedb.dev/logo.png",
+            "type": "cover",
+            "width": 100,
+            "height": 100
+          },
+          "remote_data": {
+            "url": "monplayer://monplayer.org?link=https%3A%2F%2Fop-pvd.moviedb.dev&type=provider",
+            "external": true
+          }
+        },
+        {
+          "id": "thapcamtv",
+          "name": "ThapcamTV",
+          "display": "text-below",
+          "image": {
+            "url": "https://thapcamiptv.com/10cam-logo-app-light.jpg",
+            "type": "cover",
+            "width": 100,
+            "height": 100
+          },
+          "remote_data": {
+            "url": "monplayer://monplayer.org?link=https%3A%2F%2Ftctv.pro&type=provider",
+            "external": true
+          }
+        }
+      ]
+    }
+  ],
+  "sorts": [],
+  "org_metadata": {
+    "title": "VeboTV - Trực tiếp Bóng Đá hàng đầu Việt Nam",
+    "description": "VeboTV - Trực tiếp Bóng Đá hàng đầu Việt Nam",
+    "image": "https://vbtv.pro/share-vb.jpg"
+  },
+  "notice": {
+    "id": "notice",
+    "link": "https://t.me/xemgicungshare",
+    "text": "",
+    "icon": "https://vbtv.pro/tele.png",
+    "closeable": true
+  },
+  "option": {
+    "save_history": false,
+    "save_search_history": false,
+    "save_wishlist": false
+  }
+}

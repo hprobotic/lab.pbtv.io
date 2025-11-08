@@ -16,12 +16,16 @@
     "format:diff": "prettier --list-different \"**/*.{js,md,scss}\""
   },
   "dependencies": {
-    "@carbon/react": "^1.35.0",
+    "@carbon/icons-react": "^11.69.0",
+    "@carbon/pictograms-react": "^11.88.0",
+    "@carbon/react": "^1.93.0",
     "eslint": "8.44.0",
     "eslint-config-next": "13.4.9",
+    "gatsby-theme-carbon": "^4.3.19",
     "next": "13.4.9",
     "react": "18.2.0",
-    "react-dom": "18.2.0"
+    "react-dom": "18.2.0",
+    "sass": "1.63.6"
   },
   "devDependencies": {
     "@commitlint/cli": "7.5.2",
