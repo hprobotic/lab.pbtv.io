@@ -1,18 +1,22 @@
+@use '@carbon/react/scss/spacing' as *;
+@use '@carbon/react/scss/theme' as *;
+@use '@carbon/react/scss/type' as *;
+
 .call-to-action {
-    z-index: 1;
+  z-index: 1;
+}
+
+.callout-link {
+  @include type-style('body-long-02');
+  margin-top: $spacing-06;
+  display: block;
+}
+
+:global {
+  .container--homepage [class*='Main'] {
+    padding-top: 3rem;
   }
-  
-  .callout-link {
-    @include type-style('body-long-02');
-    margin-top: $spacing-06;
-    display: block;
+  .container--white {
+    background: $gray-10;
   }
-  
-  :global {
-    .container--homepage [class*='Main'] {
-      padding-top: 3rem;
-    }
-    .container--white {
-      background: $gray-10;
-    }
-  }
+}
